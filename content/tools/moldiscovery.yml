@@ -1,0 +1,65 @@
+$schema: ../../schemas/tool.schema.json
+slug: moldiscovery
+name: MolDiscovery
+summary: A probabilistic small-molecule structure database search that learns how
+  fragmentation graphs match measured MS/MS.
+description: The search learns a fragmentation-graph scoring model and evaluates spectrum–structure
+  matches over a candidate database. The paper describes estimation of search-level
+  false discovery rates.
+links:
+  primary: https://github.com/mohimanilab/molDiscovery
+  documentation: https://github.com/mohimanilab/molDiscovery#readme
+  repository: https://github.com/mohimanilab/molDiscovery
+resource_types:
+- software_application
+functions:
+  primary: annotation_identification
+  capabilities:
+  - structure_database_search
+platforms:
+- lc_ms
+analysis_types:
+- untargeted
+interfaces:
+- command_line
+access:
+  model: unknown
+  notes: Use the linked project for access and check its terms before use or redistribution.
+data:
+  input_types:
+  - spectra
+  output_types:
+  - compound_list
+  other_input_formats:
+  - Tandem mass spectra and a compatible candidate structure database
+  other_output_formats:
+  - Ranked structure-spectrum matches with search scores
+publications:
+- doi: 10.1038/s41467-021-23986-0
+  type: primary
+  citation: 'MolDiscovery: learning mass spectrometry fragmentation of small molecules'
+common_uses:
+- Prioritize candidate structures when a direct reference-spectrum match is unavailable.
+scope:
+  designed_for:
+  - A probabilistic small-molecule structure database search that learns how fragmentation
+    graphs match measured MS/MS.
+  not_designed_for:
+  - Confirming the identity of structures absent from the candidate database.
+  requirements:
+  - Tandem spectra with usable precursor and charge information and a suitable structure
+    database.
+  considerations:
+  - Candidate coverage, adduct and fragmentation assumptions limit interpretation;
+    check search-level error estimates and confirm priority hits independently.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Reviewed the linked project documentation and primary publication on 2026-12-03.
+    This review did not include software execution or verification of service availability.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'

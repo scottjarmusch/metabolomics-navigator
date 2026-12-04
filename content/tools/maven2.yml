@@ -1,0 +1,67 @@
+$schema: ../../schemas/tool.schema.json
+slug: maven2
+name: MAVEN2
+summary: A desktop LC-MS/MS workbench for exploring chromatograms, reviewing peak
+  groups and matching metabolite and lipid spectra.
+description: The published MAVEN update added MS/MS library search for metabolomics
+  and lipidomics. This entry refers to the eugenemel project.
+links:
+  primary: https://github.com/eugenemel/maven/releases/tag/2.11.8
+  documentation: https://github.com/eugenemel/maven#readme
+  repository: https://github.com/eugenemel/maven
+resource_types:
+- software_application
+functions:
+  primary: preprocessing
+  capabilities:
+  - chromatogram_building
+platforms:
+- lc_ms
+analysis_types:
+- lipidomics
+interfaces:
+- desktop_gui
+access:
+  model: open_source
+  license: GPL-3.0
+  notes: The listed license applies to the project code. Check terms for included
+    or external data and libraries.
+data:
+  input_types:
+  - raw_instrument_data
+  output_types:
+  - feature_table
+  other_input_formats:
+  - Supported LC-MS/MS files and a compatible spectral library for library search
+  other_output_formats:
+  - Peak-group results, chromatograms and spectral matches in the GUI
+publications:
+- doi: 10.3390/metabo12080684
+  type: primary
+  citation: 'MAVEN2: An Updated Open-Source Mass Spectrometry Exploration Platform'
+common_uses:
+- Review chromatographic peak groups and candidate library matches within the same
+  desktop workflow.
+scope:
+  designed_for:
+  - A desktop LC-MS/MS workbench for exploring chromatograms, reviewing peak groups
+    and matching metabolite and lipid spectra.
+  not_designed_for:
+  - Inferring exact lipid structure beyond the resolving power of the acquired fragments.
+  requirements:
+  - Compatible converted LC-MS/MS data and a reference library appropriate to the
+    acquisition.
+  considerations:
+  - Candidate matches depend on precursor and product tolerances, adducts and library
+    coverage.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Reviewed the linked project documentation and primary publication on 2026-12-03.
+    This review did not include software execution or verification of service availability.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'

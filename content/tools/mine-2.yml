@@ -1,0 +1,65 @@
+$schema: ../../schemas/tool.schema.json
+slug: mine-2
+name: MINE 2.0
+summary: A database of small molecules predicted from known metabolites through biochemical
+  transformation rules.
+description: Search theoretical chemical space for candidate formulas or structures
+  associated with unknown features.
+links:
+  primary: https://minedatabase.ci.northwestern.edu
+  documentation: https://minedatabase.ci.northwestern.edu
+resource_types:
+- database_knowledgebase
+functions:
+  primary: reference_data_search
+  capabilities:
+  - structure_database_search
+platforms:
+- platform_independent
+analysis_types:
+- untargeted
+interfaces:
+- web_app
+access:
+  model: unknown
+  notes: Consult the linked project for access, dependencies and applicable data or
+    software terms.
+data:
+  input_types:
+  - compound_list
+  output_types:
+  - molecular_structures
+  other_input_formats:
+  - Compound, mass or structure queries as supported by the database
+  other_output_formats:
+  - Known and reaction-rule-derived compound records
+common_uses:
+- Search theoretical chemical space for candidate formulas or structures associated
+  with unknown features.
+scope:
+  designed_for:
+  - Search theoretical chemical space for candidate formulas or structures associated
+    with unknown features.
+  not_designed_for:
+  - Rule-generated metabolites are theoretical candidates and may not exist in the
+    analyzed sample.
+  requirements:
+  - Select the appropriate compound constraints and review the transformation provenance.
+  considerations:
+  - Rule-generated metabolites are theoretical candidates and may not exist in the
+    analyzed sample.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Editorial review of the linked project and its cited evidence on 2026-12-03.
+    Software execution and live service operation were outside this review.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'
+publications:
+- doi: 10.1093/bioinformatics/btac331
+  type: primary
+  citation: 'MINE 2.0: enhanced coverage of predicted biochemical compounds'

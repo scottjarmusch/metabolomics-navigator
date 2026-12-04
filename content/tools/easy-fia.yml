@@ -1,0 +1,64 @@
+$schema: ../../schemas/tool.schema.json
+slug: easy-fia
+name: EASY-FIA
+summary: Software for preprocessing untargeted flow-injection MS metabolomics data.
+description: Extract reproducible feature measurements from acquisitions without a
+  chromatographic separation.
+links:
+  primary: https://github.com/AMrbt20/EASY-FIA/
+  documentation: https://github.com/AMrbt20/EASY-FIA/#readme
+resource_types:
+- software_application
+functions:
+  primary: preprocessing
+  capabilities:
+  - blank_filtering
+platforms:
+- direct_infusion_ms
+analysis_types:
+- untargeted
+interfaces:
+- matlab
+- desktop_gui
+access:
+  model: open_source
+  notes: Consult the linked project for access, dependencies and applicable data or
+    software terms.
+  license: GPL-3.0
+data:
+  input_types:
+  - raw_instrument_data
+  output_types:
+  - feature_table
+  other_input_formats:
+  - CSV exports of samples and blanks from FIA-HRMS
+  other_output_formats:
+  - Preprocessed feature intensity tables
+common_uses:
+- Extract reproducible feature measurements from acquisitions without a chromatographic
+  separation.
+scope:
+  designed_for:
+  - Extract reproducible feature measurements from acquisitions without a chromatographic
+    separation.
+  not_designed_for:
+  - Isobaric interference can remain unresolved without separation or orthogonal evidence.
+  requirements:
+  - Provide compatible CSV exports of samples and relevant blank runs.
+  considerations:
+  - Isobaric interference can remain unresolved without separation or orthogonal evidence.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Editorial review of the linked project and its cited evidence on 2026-12-03.
+    Software execution and live service operation were outside this review.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'
+publications:
+- doi: 10.3390/metabo13010013
+  type: primary
+  citation: 'EASY-FIA: a tool for flow injection analysis mass spectrometry metabolomics'

@@ -1,0 +1,72 @@
+$schema: ../../schemas/tool.schema.json
+slug: metaboseek
+name: Metaboseek
+summary: An interactive LC-MS environment for examining comparative feature tables
+  alongside chromatograms, spectra and annotation evidence.
+description: The package can use xcms for feature detection and grouping or work with
+  previously processed feature tables for downstream inspection.
+links:
+  primary: https://github.com/mjhelf/Metaboseek
+  documentation: https://metaboseek.com/
+  repository: https://github.com/mjhelf/Metaboseek
+resource_types:
+- software_application
+functions:
+  primary: visualization_reporting
+  capabilities:
+  - interactive_dashboard
+platforms:
+- lc_ms
+analysis_types:
+- untargeted
+interfaces:
+- desktop_gui
+access:
+  model: open_source
+  license: GPL-3.0
+  notes: The listed license applies to the project code. Check terms for included
+    or external data and libraries.
+data:
+  input_types:
+  - feature_table
+  output_types:
+  - report
+  other_input_formats:
+  - Feature table with optional LC-MS files and MS/MS spectra
+  other_output_formats:
+  - Interactive chromatograms, spectra and feature-level analyses
+publications:
+- doi: 10.1038/s41467-022-28391-9
+  type: primary
+  citation: Comparative metabolomics with Metaboseek reveals functions of a conserved
+    fat metabolism pathway in C. elegans
+common_uses:
+- Inspect and prioritize differential features, checking the underlying LC-MS traces
+  and spectra.
+scope:
+  designed_for:
+  - An interactive LC-MS environment for examining comparative feature tables alongside
+    chromatograms, spectra and annotation evidence.
+  not_designed_for:
+  - Automatic confirmation of proposed structures or replacing a controlled quantitative
+    assay.
+  requirements:
+  - Use compatible sample identifiers, feature tables and spectra; consult the module
+    requirements for raw data and dependencies.
+  considerations:
+  - Keep annotations linked to their evidence and review the underlying peaks before
+    interpreting filtered hits.
+related_tools:
+- slug: xcms
+  relationship: integration
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Reviewed the linked project documentation and primary publication on 2026-12-03.
+    This review did not include software execution or verification of service availability.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'

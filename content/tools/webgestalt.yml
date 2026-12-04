@@ -1,0 +1,67 @@
+$schema: ../../schemas/tool.schema.json
+slug: webgestalt
+name: WebGestalt
+summary: A web toolkit for metabolite-set enrichment and integration of enrichment
+  output across omics layers.
+description: The 2024 metabolomics workflow maps common metabolite IDs and supports
+  over-representation or ranked enrichment. Multi-omics mode combines evidence across
+  independently analyzed lists.
+links:
+  primary: https://www.webgestalt.org
+  documentation: https://2024.webgestalt.org/docs/index.html
+resource_types:
+- web_service
+functions:
+  primary: pathway_interpretation
+  capabilities:
+  - pathway_enrichment
+platforms:
+- platform_independent
+analysis_types:
+- multiomics
+interfaces:
+- web_app
+access:
+  model: free_web_service
+  notes: Use the public web interface. Follow its current guidance for uploaded lists
+    and exported results.
+data:
+  input_types:
+  - compound_list
+  output_types:
+  - statistical_results
+  other_input_formats:
+  - Metabolite identifiers as a ranked list or hit list plus background
+  other_output_formats:
+  - Enrichment tables and pathway visualizations
+publications:
+- doi: 10.1093/nar/gkae456
+  type: primary
+  citation: 'WebGestalt 2024: faster gene set analysis and new support for metabolomics
+    and multi-omics'
+common_uses:
+- Run enrichment on identified metabolites and inspect matched identifiers and pathway
+  context.
+scope:
+  designed_for:
+  - A web toolkit for metabolite-set enrichment and integration of enrichment output
+    across omics layers.
+  not_designed_for:
+  - Pathway inference directly from unidentified m/z values.
+  requirements:
+  - Resolvable metabolite identifiers and a background or ranking suitable for the
+    chosen test.
+  considerations:
+  - Identifier mapping and the measured background influence significance; inspect
+    unmapped IDs and overlapping sets.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Reviewed the linked project documentation and primary publication on 2026-12-03.
+    This review did not include software execution or verification of service availability.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'

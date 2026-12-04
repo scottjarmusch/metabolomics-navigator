@@ -1,0 +1,62 @@
+$schema: ../../schemas/tool.schema.json
+slug: mscompiler
+name: mscompiler
+summary: An R package for compiling and searching tandem mass spectral references.
+description: Create a consistent local MS/MS library and compare experimental spectra
+  against it.
+links:
+  primary: https://github.com/QizhiSu/mspcompiler
+  documentation: https://github.com/QizhiSu/mspcompiler#readme
+resource_types:
+- programming_package
+functions:
+  primary: data_management_sharing
+  capabilities:
+  - library_matching
+platforms:
+- lc_ms
+analysis_types:
+- untargeted
+interfaces:
+- r_package
+access:
+  model: source_available
+  notes: Consult the linked project for access, dependencies and applicable data or
+    software terms.
+data:
+  input_types:
+  - spectral_library
+  output_types:
+  - spectral_library
+  other_input_formats:
+  - Curated spectra and associated compound metadata
+  other_output_formats:
+  - Compiled reference libraries and search results
+common_uses:
+- Create a consistent local MS/MS library and compare experimental spectra against
+  it.
+scope:
+  designed_for:
+  - Create a consistent local MS/MS library and compare experimental spectra against
+    it.
+  not_designed_for:
+  - Library coverage and match settings constrain the evidence available for annotation.
+  requirements:
+  - Provide compatible reference data with accurate compound and acquisition metadata.
+  considerations:
+  - Library coverage and match settings constrain the evidence available for annotation.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Editorial review of the linked project and its cited evidence on 2026-12-03.
+    Software execution and live service operation were outside this review.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'
+publications:
+- doi: 10.1021/acs.analchem.2c05389
+  type: primary
+  citation: 'mscompiler: compiling and searching MS/MS spectral libraries'

@@ -1,0 +1,70 @@
+$schema: ../../schemas/tool.schema.json
+slug: minems2
+name: mineMS2
+summary: A tool for extracting recurring fragmentation-graph patterns based on mass
+  differences among MS/MS fragment ions.
+description: The R package mines exact recurrent subgraphs of fragment mass differences.
+  Its vignettes cover interpretation and use alongside GNPS molecular networks.
+links:
+  primary: https://github.com/odisce/mineMS2
+  documentation: https://github.com/odisce/mineMS2#readme
+  repository: https://github.com/odisce/mineMS2
+resource_types:
+- programming_package
+functions:
+  primary: spectral_analysis
+  capabilities:
+  - ms2_processing
+platforms:
+- lc_ms
+analysis_types:
+- untargeted
+interfaces:
+- r_package
+access:
+  model: open_source
+  license: CECILL-2.1
+  notes: The listed license applies to the project code. Check terms for included
+    or external data and libraries.
+data:
+  input_types:
+  - spectral_library
+  output_types:
+  - report
+  other_input_formats:
+  - Collections of MS/MS fragment peak lists prepared for the documented workflow
+  other_output_formats:
+  - Mined fragmentation graph patterns and their occurrence across spectra
+publications:
+- doi: 10.1186/s13321-025-01051-y
+  type: primary
+  citation: 'mineMS2: annotation of spectral libraries with exact fragmentation patterns'
+common_uses:
+- Compare spectra using recurring multi-fragment patterns, alongside spectral similarity.
+scope:
+  designed_for:
+  - A tool for extracting recurring fragmentation-graph patterns based on mass differences
+    among MS/MS fragment ions.
+  not_designed_for:
+  - Interpreting every edge as a mechanistic neutral loss or assigning an exact structure
+    from a recurring pattern.
+  requirements:
+  - MS/MS peak lists of suitable quality and a mass-difference tolerance appropriate
+    to the instrument.
+  considerations:
+  - Edges can connect fragments from alternative pathways; a recurrent pattern provides
+    comparative evidence.
+related_tools:
+- slug: ms2lda
+  relationship: alternative
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Reviewed the linked project documentation and primary publication on 2026-12-03.
+    This review did not include software execution or verification of service availability.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'

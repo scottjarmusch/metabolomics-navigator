@@ -1,0 +1,61 @@
+$schema: ../../schemas/tool.schema.json
+slug: hexpmetdb
+name: HExpMetDB
+summary: A reference dataset for human exposure-related compounds and metabolites
+  relevant to untargeted exposomics.
+description: Build or refine suspect lists for exposure-related compound annotation.
+links:
+  primary: https://github.com/FangLabNTU/HExpMetDB
+  documentation: https://github.com/FangLabNTU/HExpMetDB#readme
+resource_types:
+- database_knowledgebase
+functions:
+  primary: reference_data_search
+  capabilities:
+  - structure_database_search
+platforms:
+- platform_independent
+analysis_types:
+- exposomics
+interfaces:
+- web_app
+access:
+  model: unknown
+  notes: Consult the linked project for access, dependencies and applicable data or
+    software terms.
+data:
+  input_types:
+  - compound_list
+  output_types:
+  - molecular_structures
+  other_input_formats:
+  - Exposure-compound queries or identifiers
+  other_output_formats:
+  - Reference exposure metabolite records and descriptors
+common_uses:
+- Build or refine suspect lists for exposure-related compound annotation.
+scope:
+  designed_for:
+  - Build or refine suspect lists for exposure-related compound annotation.
+  not_designed_for:
+  - Inclusion in a suspect list does not establish exposure or identity in a sample.
+  requirements:
+  - Review the dataset fields and identifiers and select compounds relevant to the
+    sample context.
+  considerations:
+  - Inclusion in a suspect list does not establish exposure or identity in a sample.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Editorial review of the linked project and its cited evidence on 2026-12-03.
+    Software execution and live service operation were outside this review.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'
+publications:
+- doi: 10.1289/EHP7722
+  type: primary
+  citation: 'HExpMetDB: human exposure metabolite database'

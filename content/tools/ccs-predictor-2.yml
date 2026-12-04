@@ -1,0 +1,61 @@
+$schema: ../../schemas/tool.schema.json
+slug: ccs-predictor-2
+name: CCS Predictor 2.0
+summary: A notebook workflow for estimating collision cross sections and comparing
+  candidate assignments in ion mobility MS.
+description: Use predicted CCS as an additional constraint alongside accurate mass
+  or spectra.
+links:
+  primary: https://github.com/facundof2016/CCSP2.0
+  documentation: https://github.com/facundof2016/CCSP2.0#readme
+resource_types:
+- software_application
+functions:
+  primary: annotation_identification
+  capabilities:
+  - ccs_prediction
+platforms:
+- lc_ms
+analysis_types:
+- untargeted
+interfaces:
+- notebook
+access:
+  model: source_available
+  notes: Consult the linked project for access, dependencies and applicable data or
+    software terms.
+data:
+  input_types:
+  - molecular_structures
+  output_types:
+  - statistical_results
+  other_input_formats:
+  - Molecular structures and model-specific ion descriptors
+  other_output_formats:
+  - Predicted collision cross sections
+common_uses:
+- Use predicted CCS as an additional constraint alongside accurate mass or spectra.
+scope:
+  designed_for:
+  - Use predicted CCS as an additional constraint alongside accurate mass or spectra.
+  not_designed_for:
+  - Predicted CCS carries model error and may not separate similar isomers.
+  requirements:
+  - Check the model's supported ion classes and settings against your measurement.
+  considerations:
+  - Predicted CCS carries model error and may not separate similar isomers.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Editorial review of the linked project and its cited evidence on 2026-12-03.
+    Software execution and live service operation were outside this review.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'
+publications:
+- doi: 10.1021/acs.analchem.2c03491
+  type: primary
+  citation: Collision Cross Section Predictor 2.0

@@ -1,0 +1,67 @@
+$schema: ../../schemas/tool.schema.json
+slug: annosm
+name: AnnoSM
+summary: An annotation tool that uses diagnostic tandem-MS fragments to propose substitution
+  patterns on supported small-molecule skeletons.
+description: The project distributes characteristic fragment references, example spectra
+  and notebooks for comparing observed fragments with substitution patterns.
+links:
+  primary: https://github.com/YangHuaLab/AnnoSM
+  documentation: https://github.com/YangHuaLab/AnnoSM/blob/main/User%20Manual.pdf
+  repository: https://github.com/YangHuaLab/AnnoSM
+resource_types:
+- software_application
+functions:
+  primary: annotation_identification
+  capabilities:
+  - substructure_prediction
+platforms:
+- lc_ms
+analysis_types:
+- untargeted
+interfaces:
+- notebook
+access:
+  model: unknown
+  notes: The repository supplies R code, notebooks, a manual and test MGF files. Check
+    terms before reuse.
+data:
+  input_types:
+  - spectra
+  output_types:
+  - compound_list
+  other_input_formats:
+  - MGF tandem spectra and skeleton-specific characteristic fragment references
+  other_output_formats:
+  - Proposed substituent patterns for a supported parent skeleton
+publications:
+- doi: 10.1021/acs.analchem.3c04946
+  type: primary
+  citation: 'AnnoSM: An Automated Annotation Tool for Determining the Substituent
+    Modes on the Parent Skeleton Based on a Characteristic MS/MS Fragment Ion Library'
+common_uses:
+- Screen spectra for fragment evidence consistent with modifications on a supported
+  skeleton.
+scope:
+  designed_for:
+  - An annotation tool that uses diagnostic tandem-MS fragments to propose substitution
+    patterns on supported small-molecule skeletons.
+  not_designed_for:
+  - General de novo structure determination across arbitrary compound classes.
+  requirements:
+  - Tandem spectra with the diagnostic ions needed by the applicable reference fragment
+    library.
+  considerations:
+  - A compatible fragmentation pattern narrows candidates; independent evidence may
+    still be needed to distinguish positions or isomers.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Reviewed the linked project documentation and primary publication on 2026-12-03.
+    This review did not include software execution or verification of service availability.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'

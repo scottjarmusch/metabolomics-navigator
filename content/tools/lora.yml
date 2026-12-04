@@ -1,0 +1,69 @@
+$schema: ../../schemas/tool.schema.json
+slug: lora
+name: LORA
+summary: A browser tool that parses lipid names and tests whether documented structural
+  attributes are over-represented in a selected set.
+description: Goslin parses lipid names at the structural resolution present in the
+  input. The tool compares a query set against a supplied background to identify over-represented
+  structural properties.
+links:
+  primary: https://lora.metabolomics.fgu.cas.cz/
+  documentation: https://lora.metabolomics.fgu.cas.cz/
+resource_types:
+- web_service
+functions:
+  primary: pathway_interpretation
+  capabilities:
+  - pathway_enrichment
+platforms:
+- platform_independent
+analysis_types:
+- lipidomics
+interfaces:
+- web_app
+access:
+  model: free_web_service
+  notes: The documented web application accepts lipid name lists. Review hosting and
+    data submission terms before uploading.
+data:
+  input_types:
+  - compound_list
+  output_types:
+  - statistical_results
+  other_input_formats:
+  - Query and background lists of lipid names in a supported Goslin grammar
+  other_output_formats:
+  - Over-representation results for lipid structural terms and interactive summaries
+publications:
+- doi: 10.1021/acs.analchem.3c02039
+  type: primary
+  citation: LORA, Lipid Over-Representation Analysis Based on Structural Information
+common_uses:
+- Compare a set of selected lipids to the measured reference lipidome for enriched
+  headgroups or chain properties.
+scope:
+  designed_for:
+  - A browser tool that parses lipid names and tests whether documented structural
+    attributes are over-represented in a selected set.
+  not_designed_for:
+  - Inferring structural details missing from input annotations.
+  requirements:
+  - Query and reference lipid lists with names that can be parsed at the intended
+    structural resolution.
+  considerations:
+  - The measured background, ambiguous names and differences in annotation granularity
+    can change the results.
+related_tools:
+- slug: lion-web
+  relationship: alternative
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Reviewed the linked project documentation and primary publication on 2026-12-03.
+    This review did not include software execution or verification of service availability.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'

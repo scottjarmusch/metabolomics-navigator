@@ -1,0 +1,63 @@
+$schema: ../../schemas/tool.schema.json
+slug: multi-msi-processor
+name: Multi‑MSI Processor
+summary: Software integrating data reading, ion image visualization and downstream
+  processing for imaging MS.
+description: Explore spatial molecular signals and process compatible imaging datasets.
+links:
+  primary: https://github.com/multimsiproc/MMP
+  documentation: https://github.com/multimsiproc/MMP#readme
+resource_types:
+- software_application
+functions:
+  primary: visualization_reporting
+  capabilities:
+  - spectral_data_io
+platforms:
+- imaging_ms
+analysis_types:
+- spatial_metabolomics
+interfaces:
+- desktop_gui
+access:
+  model: source_available
+  notes: Consult the linked project for access, dependencies and applicable data or
+    software terms.
+data:
+  input_types:
+  - imaging_data
+  output_types:
+  - report
+  other_input_formats:
+  - Mass spectrometry imaging datasets in supported formats
+  other_output_formats:
+  - Ion images and exploratory postprocessing results
+common_uses:
+- Explore spatial molecular signals and process compatible imaging datasets.
+scope:
+  designed_for:
+  - Explore spatial molecular signals and process compatible imaging datasets.
+  not_designed_for:
+  - Visualization cannot remove ambiguity in assignment or compensate for differences
+    in acquisition.
+  requirements:
+  - Check reader support and the required acquisition metadata.
+  considerations:
+  - Visualization cannot remove ambiguity in assignment or compensate for differences
+    in acquisition.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Editorial review of the linked project and its cited evidence on 2026-12-03.
+    Software execution and live service operation were outside this review.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'
+publications:
+- doi: 10.1021/acs.analchem.3c04192
+  type: primary
+  citation: Multi-MSI Processor for processing and visualization of mass spectrometry
+    imaging data

@@ -1,0 +1,63 @@
+$schema: ../../schemas/tool.schema.json
+slug: pomashiny
+name: POMAShiny
+summary: A Shiny interface for downstream exploratory and statistical analysis of
+  processed metabolomics and proteomics tables.
+description: Inspect abundance data and compare sample groups with documented preprocessing
+  settings.
+links:
+  primary: https://github.com/nutrimetabolomics/POMAShiny
+  documentation: https://github.com/nutrimetabolomics/POMAShiny#readme
+resource_types:
+- software_application
+functions:
+  primary: statistics
+  capabilities:
+  - multivariate_statistics
+platforms:
+- platform_independent
+analysis_types:
+- multiomics
+interfaces:
+- web_app
+access:
+  model: unknown
+  notes: Consult the linked project for access, dependencies and applicable data or
+    software terms.
+data:
+  input_types:
+  - feature_table
+  output_types:
+  - statistical_results
+  other_input_formats:
+  - Processed abundance data and sample annotations
+  other_output_formats:
+  - Statistical summaries and interactive visualizations
+common_uses:
+- Inspect abundance data and compare sample groups with documented preprocessing settings.
+scope:
+  designed_for:
+  - Inspect abundance data and compare sample groups with documented preprocessing
+    settings.
+  not_designed_for:
+  - Check the chosen model and experimental design before interpreting feature differences.
+  requirements:
+  - Provide matched sample metadata and an appropriate processed abundance table.
+  considerations:
+  - Check the chosen model and experimental design before interpreting feature differences.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Editorial review of the linked project and its cited evidence on 2026-12-03.
+    Software execution and live service operation were outside this review.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'
+publications:
+- doi: 10.1371/journal.pcbi.1009148
+  type: primary
+  citation: 'POMAShiny: a user-friendly web-based workflow for metabolomics and proteomics
+    data analysis'

@@ -1,0 +1,61 @@
+$schema: ../../schemas/tool.schema.json
+slug: peakmeister
+name: PeakMeister
+summary: An R workflow for processing CE-MS metabolomics measurements with migration
+  indices.
+description: Align and assess CE-MS signals using a standardized migration coordinate.
+links:
+  primary: https://github.com/PBM-Group/PeakMeister
+  documentation: https://github.com/PBM-Group/PeakMeister#readme
+resource_types:
+- programming_package
+functions:
+  primary: preprocessing
+  capabilities:
+  - retention_time_alignment
+platforms:
+- ce_ms
+analysis_types:
+- untargeted
+interfaces:
+- r_package
+access:
+  model: source_available
+  notes: Consult the linked project for access, dependencies and applicable data or
+    software terms.
+data:
+  input_types:
+  - raw_instrument_data
+  output_types:
+  - feature_table
+  other_input_formats:
+  - CE-MS data and migration-index reference information
+  other_output_formats:
+  - Aligned features with standardized migration coordinates
+common_uses:
+- Align and assess CE-MS signals using a standardized migration coordinate.
+scope:
+  designed_for:
+  - Align and assess CE-MS signals using a standardized migration coordinate.
+  not_designed_for:
+  - Index alignment improves comparison but does not independently identify metabolites.
+  requirements:
+  - Provide appropriate reference signals, methods and measurement files.
+  considerations:
+  - Index alignment improves comparison but does not independently identify metabolites.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Editorial review of the linked project and its cited evidence on 2026-12-03.
+    Software execution and live service operation were outside this review.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'
+publications:
+- doi: 10.1021/acs.analchem.4c03513
+  type: primary
+  citation: 'PeakMeister: processing of capillary electrophoresis mass spectrometry
+    data using migration indices'

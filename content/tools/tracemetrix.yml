@@ -1,0 +1,62 @@
+$schema: ../../schemas/tool.schema.json
+slug: tracemetrix
+name: TraceMetrix
+summary: A browser platform combining metabolomics preprocessing, exploratory statistics
+  and functional interpretation.
+description: Explore metabolic contrasts using a documented end-to-end software workflow.
+links:
+  primary: https://www.biosino.org/tracemetrix/
+  documentation: https://www.biosino.org/tracemetrix/
+resource_types:
+- software_application
+functions:
+  primary: statistics
+  capabilities:
+  - interactive_dashboard
+platforms:
+- lc_ms
+analysis_types:
+- untargeted
+interfaces:
+- web_app
+access:
+  model: unknown
+  notes: Consult the linked project for access, dependencies and applicable data or
+    software terms.
+data:
+  input_types:
+  - feature_table
+  output_types:
+  - statistical_results
+  other_input_formats:
+  - Compatible metabolomics data files and sample information
+  other_output_formats:
+  - Processed features, statistics and pathway summaries
+common_uses:
+- Explore metabolic contrasts using a documented end-to-end software workflow.
+scope:
+  designed_for:
+  - Explore metabolic contrasts using a documented end-to-end software workflow.
+  not_designed_for:
+  - Model fit and annotation uncertainty limit downstream pathway and association
+    results.
+  requirements:
+  - Select the appropriate input layout and species context for the intended modules.
+  considerations:
+  - Model fit and annotation uncertainty limit downstream pathway and association
+    results.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Editorial review of the linked project and its cited evidence on 2026-12-03.
+    Software execution and live service operation were outside this review.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'
+publications:
+- doi: 10.1186/s13321-025-01095-0
+  type: primary
+  citation: 'TraceMetrix: a web platform for metabolomics data analysis'

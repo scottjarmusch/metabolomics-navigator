@@ -1,0 +1,64 @@
+$schema: ../../schemas/tool.schema.json
+slug: spacem
+name: SpaceM
+summary: Analysis code for connecting microscopy-based cell segmentation with MALDI
+  imaging signals in cultured cells.
+description: Associate MALDI ablation locations with segmented cells and review cell-level
+  ion profiles.
+links:
+  primary: https://github.com/alexandrovteam/SpaceM
+  documentation: https://github.com/alexandrovteam/SpaceM#readme
+resource_types:
+- programming_package
+functions:
+  primary: multiomics_integration
+  capabilities:
+  - metadata_contextualization
+platforms:
+- imaging_ms
+analysis_types:
+- spatial_metabolomics
+interfaces:
+- python_package
+access:
+  model: source_available
+  notes: Consult the linked project for access, dependencies and applicable data or
+    software terms.
+data:
+  input_types:
+  - imaging_data
+  output_types:
+  - feature_table
+  other_input_formats:
+  - Registered microscopy and MALDI imaging mass spectrometry data
+  other_output_formats:
+  - Cell-linked ion intensity profiles
+common_uses:
+- Associate MALDI ablation locations with segmented cells and review cell-level ion
+  profiles.
+scope:
+  designed_for:
+  - Associate MALDI ablation locations with segmented cells and review cell-level
+    ion profiles.
+  not_designed_for:
+  - Signals shared across cells or unresolved ions can limit cell-level interpretation.
+  requirements:
+  - Use the matched microscopy, imaging data and registration information required
+    by SpaceM.
+  considerations:
+  - Signals shared across cells or unresolved ions can limit cell-level interpretation.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Editorial review of the linked project and its cited evidence on 2026-12-03.
+    Software execution and live service operation were outside this review.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'
+publications:
+- doi: 10.1038/s41592-021-01198-0
+  type: primary
+  citation: SpaceM reveals metabolic states of single cells

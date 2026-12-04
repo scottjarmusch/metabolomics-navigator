@@ -1,0 +1,66 @@
+$schema: ../../schemas/tool.schema.json
+slug: mgwas-explorer
+name: mGWAS-Explorer 2.0
+summary: A platform for exploring genetic associations involving metabolite traits
+  and related phenotypes.
+description: Look up metabolite-associated loci and follow connections in the underlying
+  association resources.
+links:
+  primary: https://www.mgwas.ca/
+  documentation: https://www.mgwas.ca/
+resource_types:
+- database_knowledgebase
+functions:
+  primary: pathway_interpretation
+  capabilities:
+  - metadata_contextualization
+platforms:
+- platform_independent
+analysis_types:
+- multiomics
+interfaces:
+- web_app
+access:
+  model: unknown
+  notes: Consult the linked project for access, dependencies and applicable data or
+    software terms.
+data:
+  input_types:
+  - compound_list
+  output_types:
+  - statistical_results
+  other_input_formats:
+  - Metabolite or genetic association queries
+  other_output_formats:
+  - Association summaries and network context
+common_uses:
+- Look up metabolite-associated loci and follow connections in the underlying association
+  resources.
+scope:
+  designed_for:
+  - Look up metabolite-associated loci and follow connections in the underlying association
+    resources.
+  not_designed_for:
+  - Association results depend on population and assay and are distinct from causal
+    evidence.
+  requirements:
+  - Use supported identifiers and review the study context for each association.
+  considerations:
+  - Association results depend on population and assay and are distinct from causal
+    evidence.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Editorial review of the linked project and its cited evidence on 2026-12-03.
+    Software execution and live service operation were outside this review.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'
+publications:
+- doi: 10.3390/metabo13070826
+  type: primary
+  citation: mGWAS-Explorer 2.0 for interpreting metabolomics-based genome-wide association
+    studies

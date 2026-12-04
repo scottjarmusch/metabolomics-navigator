@@ -1,0 +1,67 @@
+$schema: ../../schemas/tool.schema.json
+slug: spatialmeta
+name: SpatialMETA
+summary: A Python framework for registering and integrating spatial metabolomics and
+  transcriptomics across modalities and samples.
+description: The framework models within-sample alignment across modalities and integrates
+  joint profiles across samples. The documentation provides separate integration and
+  analysis notebooks.
+links:
+  primary: https://github.com/WanluLiuLab/SpatialMETA
+  documentation: https://spatialmeta.readthedocs.io/en/latest/
+  repository: https://github.com/WanluLiuLab/SpatialMETA
+resource_types:
+- programming_package
+functions:
+  primary: multiomics_integration
+  capabilities:
+  - multivariate_statistics
+platforms:
+- imaging_ms
+analysis_types:
+- spatial_metabolomics
+interfaces:
+- python_package
+access:
+  model: unknown
+  notes: Use the linked project for access and check its terms before use or redistribution.
+data:
+  input_types:
+  - imaging_data
+  output_types:
+  - statistical_results
+  other_input_formats:
+  - Spatial metabolomics and transcriptomics matrices with coordinates
+  other_output_formats:
+  - Joint embeddings and spatial maps for downstream comparisons
+publications:
+- doi: 10.1038/s41467-025-63915-z
+  type: primary
+  citation: Integrating cross-sample and cross-modal data for spatial transcriptomics
+    and metabolomics with SpatialMETA
+common_uses:
+- Build joint tissue representations and inspect cross-modality spatial patterns.
+scope:
+  designed_for:
+  - A Python framework for registering and integrating spatial metabolomics and transcriptomics
+    across modalities and samples.
+  not_designed_for:
+  - Making causal claims or treating spatial proximity as evidence of direct molecular
+    interaction.
+  requirements:
+  - Matched or meaningfully alignable tissue measurements, spatial coordinates and
+    a compatible Python environment.
+  considerations:
+  - Inspect registration and resolution differences, especially with adjacent sections
+    or across batches.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Reviewed the linked project documentation and primary publication on 2026-12-03.
+    This review did not include software execution or verification of service availability.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'

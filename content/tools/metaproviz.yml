@@ -1,0 +1,63 @@
+$schema: ../../schemas/tool.schema.json
+slug: metaproviz
+name: MetaProViz
+summary: An R framework for processing, differential analysis and functional interpretation
+  of intracellular or extracellular metabolomics.
+description: Combine abundance analysis with prior knowledge to generate mechanistic
+  hypotheses.
+links:
+  primary: https://saezlab.github.io/MetaProViz/
+  documentation: https://saezlab.github.io/MetaProViz/
+resource_types:
+- programming_package
+functions:
+  primary: statistics
+  capabilities:
+  - multivariate_statistics
+platforms:
+- platform_independent
+analysis_types:
+- untargeted
+interfaces:
+- r_package
+access:
+  model: unknown
+  notes: Consult the linked project for access, dependencies and applicable data or
+    software terms.
+data:
+  input_types:
+  - feature_table
+  output_types:
+  - statistical_results
+  other_input_formats:
+  - Processed metabolite measurements and experimental metadata
+  other_output_formats:
+  - Differential results, functional summaries and plots
+common_uses:
+- Combine abundance analysis with prior knowledge to generate mechanistic hypotheses.
+scope:
+  designed_for:
+  - Combine abundance analysis with prior knowledge to generate mechanistic hypotheses.
+  not_designed_for:
+  - Functional associations depend on compound coverage and identifier mapping.
+  requirements:
+  - Provide matched samples, metabolite identifiers and a design appropriate to the
+    selected module.
+  considerations:
+  - Functional associations depend on compound coverage and identifier mapping.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Editorial review of the linked project and its cited evidence on 2026-12-03.
+    Software execution and live service operation were outside this review.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'
+publications:
+- doi: 10.1101/2025.08.18.670781
+  type: primary
+  citation: Integrated metabolomics data analysis to generate mechanistic hypotheses
+    with MetaProViz (preprint)

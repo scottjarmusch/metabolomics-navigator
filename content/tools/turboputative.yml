@@ -1,0 +1,63 @@
+$schema: ../../schemas/tool.schema.json
+slug: turboputative
+name: TurboPutative
+summary: A web workflow for tagging, renaming and organizing putative untargeted metabolomics
+  annotations.
+description: Make candidate tables easier to review and prioritize for follow-up.
+links:
+  primary: https://proteomics.cnic.es/TurboPutative/
+  documentation: https://proteomics.cnic.es/TurboPutative/
+resource_types:
+- software_application
+functions:
+  primary: annotation_identification
+  capabilities:
+  - identifier_harmonization
+platforms:
+- lc_ms
+analysis_types:
+- untargeted
+interfaces:
+- web_app
+access:
+  model: unknown
+  notes: Consult the linked project for access, dependencies and applicable data or
+    software terms.
+data:
+  input_types:
+  - compound_list
+  output_types:
+  - compound_list
+  other_input_formats:
+  - Tables of putative metabolite annotations
+  other_output_formats:
+  - Tagged and organized annotation candidates
+common_uses:
+- Make candidate tables easier to review and prioritize for follow-up.
+scope:
+  designed_for:
+  - Make candidate tables easier to review and prioritize for follow-up.
+  not_designed_for:
+  - Postprocessing changes the organization of candidate evidence rather than validating
+    a structure.
+  requirements:
+  - Supply annotation tables in the expected format and review applied filters.
+  considerations:
+  - Postprocessing changes the organization of candidate evidence rather than validating
+    a structure.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Editorial review of the linked project and its cited evidence on 2026-12-03.
+    Software execution and live service operation were outside this review.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'
+publications:
+- doi: 10.3389/fmolb.2022.952149
+  type: primary
+  citation: 'TurboPutative: a web platform for postprocessing putative metabolomics
+    annotations'

@@ -1,0 +1,64 @@
+$schema: ../../schemas/tool.schema.json
+slug: metalinksdb
+name: MetalinksDB
+summary: A knowledge resource linking metabolites and proteins for context-aware exploration
+  of intercellular interactions.
+description: Retrieve documented interactions or integrate associations into a knowledge
+  graph.
+links:
+  primary: https://metalinks.omnipathdb.org/
+  documentation: https://metalinks.omnipathdb.org/
+resource_types:
+- database_knowledgebase
+functions:
+  primary: reference_data_search
+  capabilities:
+  - metadata_contextualization
+platforms:
+- platform_independent
+analysis_types:
+- multiomics
+interfaces:
+- web_app
+access:
+  model: unknown
+  notes: Consult the linked project for access, dependencies and applicable data or
+    software terms.
+data:
+  input_types:
+  - compound_list
+  output_types:
+  - pathway_data
+  other_input_formats:
+  - Metabolite or protein queries with context filters
+  other_output_formats:
+  - Metabolite-protein associations and supporting evidence
+common_uses:
+- Retrieve documented interactions or integrate associations into a knowledge graph.
+scope:
+  designed_for:
+  - Retrieve documented interactions or integrate associations into a knowledge graph.
+  not_designed_for:
+  - Database associations vary in evidence and are distinct from direct interaction
+    measurements in a study.
+  requirements:
+  - Use compatible identifiers and review evidence and context filters.
+  considerations:
+  - Database associations vary in evidence and are distinct from direct interaction
+    measurements in a study.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Editorial review of the linked project and its cited evidence on 2026-12-03.
+    Software execution and live service operation were outside this review.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'
+publications:
+- doi: 10.1093/bib/bbae347
+  type: primary
+  citation: 'MetalinksDB: a flexible and contextualizable resource of metabolite-protein
+    interactions'

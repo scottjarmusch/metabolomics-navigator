@@ -1,0 +1,62 @@
+$schema: ../../schemas/tool.schema.json
+slug: idsl-ufa
+name: IDSL.UFA
+summary: An R package for proposing formula annotations using ion and isotope evidence
+  in untargeted LC-HRMS.
+description: Prioritize plausible formulas for features when reference spectra are
+  unavailable.
+links:
+  primary: https://cran.r-project.org/package=IDSL.UFA
+  documentation: https://cran.r-project.org/package=IDSL.UFA
+resource_types:
+- programming_package
+functions:
+  primary: annotation_identification
+  capabilities:
+  - molecular_formula_prediction
+platforms:
+- lc_ms
+analysis_types:
+- untargeted
+interfaces:
+- r_package
+access:
+  model: unknown
+  notes: Consult the linked project for access, dependencies and applicable data or
+    software terms.
+data:
+  input_types:
+  - spectra
+  output_types:
+  - compound_list
+  other_input_formats:
+  - High-resolution LC-MS data suitable for grouping mass spectral signals
+  other_output_formats:
+  - Candidate formula annotations and feature relationships
+common_uses:
+- Prioritize plausible formulas for features when reference spectra are unavailable.
+scope:
+  designed_for:
+  - Prioritize plausible formulas for features when reference spectra are unavailable.
+  not_designed_for:
+  - Formula annotation does not select a unique molecular structure.
+  requirements:
+  - Accurate MS1 measurements with signal quality adequate for evaluating ion relationships.
+  considerations:
+  - Formula annotation does not select a unique molecular structure.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Editorial review of the linked project and its cited evidence on 2026-12-03.
+    Software execution and live service operation were outside this review.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'
+publications:
+- doi: 10.1021/acs.analchem.2c00563
+  type: primary
+  citation: United Formula Annotation for Untargeted LC/HRMS Data Sets in Metabolomics
+    and Exposomics
