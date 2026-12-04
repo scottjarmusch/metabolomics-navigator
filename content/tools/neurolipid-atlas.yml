@@ -1,0 +1,65 @@
+$schema: ../../schemas/tool.schema.json
+slug: neurolipid-atlas
+name: Neurolipid Atlas
+summary: A browser and data resource for comparing lipid profiles in neurodegeneration-related
+  models and samples.
+description: The associated publication describes a collection covering induced pluripotent
+  stem cell models and other neural sample types. The browser provides dataset-level
+  metadata and interactive plots.
+links:
+  primary: https://neurolipidatlas.com/
+  documentation: https://doi.org/10.1038/s42255-025-01365-z
+resource_types:
+- data_repository
+functions:
+  primary: reference_data_search
+  capabilities:
+  - interactive_dashboard
+platforms:
+- lc_ms
+analysis_types:
+- lipidomics
+interfaces:
+- web_app
+access:
+  model: free_web_service
+  notes: Browse public datasets and check the applicable terms for each download.
+data:
+  input_types:
+  - sample_metadata
+  output_types:
+  - feature_table
+  other_input_formats:
+  - Dataset, model or condition selected in the browser
+  other_output_formats:
+  - Downloadable lipid measurements and dataset metadata
+publications:
+- doi: 10.1038/s42255-025-01365-z
+  type: primary
+  citation: 'The Neurolipid Atlas: a lipidomics resource for neurodegenerative diseases'
+common_uses:
+- Explore lipid class and species profiles, then download the matching study metadata
+  and lipid measurements.
+scope:
+  designed_for:
+  - A browser and data resource for comparing lipid profiles in neurodegeneration-related
+    models and samples.
+  not_designed_for:
+  - Searching for an unknown spectrum or treating differences across unrelated experiments
+    as a controlled comparison.
+  requirements:
+  - Select a dataset and inspect its sample groups, acquisition details and normalization.
+  considerations:
+  - Coverage reflects contributing experiments; assess annotation level and experimental
+    comparability before combining data.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Reviewed the linked project documentation and primary publication on 2026-12-03.
+    This review did not include software execution or verification of service availability.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'

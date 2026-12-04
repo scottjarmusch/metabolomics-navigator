@@ -1,0 +1,63 @@
+$schema: ../../schemas/tool.schema.json
+slug: ucl-metisolib
+name: UCL-MetIsoLib
+summary: A public high-resolution tandem mass spectral library for a bioinert HILIC
+  workflow with coverage of central carbon and related metabolites.
+description: Compare candidate isomers using reference fragmentation and method-specific
+  chromatography.
+links:
+  primary: https://github.com/kserafimov10/UCLMetIsoLib
+  documentation: https://github.com/kserafimov10/UCLMetIsoLib#readme
+resource_types:
+- spectral_library
+functions:
+  primary: annotation_identification
+  capabilities:
+  - library_matching
+platforms:
+- lc_ms
+analysis_types:
+- metabolite_profiling
+interfaces:
+- web_app
+access:
+  model: unknown
+  notes: Consult the linked project for access, dependencies and applicable data or
+    software terms.
+data:
+  input_types:
+  - spectra
+  output_types:
+  - spectral_library
+  other_input_formats:
+  - LC-MS/MS spectra and matching chromatographic information
+  other_output_formats:
+  - Reference spectra and isomer-resolved method metadata
+common_uses:
+- Compare candidate isomers using reference fragmentation and method-specific chromatography.
+scope:
+  designed_for:
+  - Compare candidate isomers using reference fragmentation and method-specific chromatography.
+  not_designed_for:
+  - Similar fragments or mismatched chromatography can limit isomer discrimination.
+  requirements:
+  - Match ionization, acquisition settings and HILIC conditions where retention is
+    used.
+  considerations:
+  - Similar fragments or mismatched chromatography can limit isomer discrimination.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Editorial review of the linked project and its cited evidence on 2026-12-03.
+    Software execution and live service operation were outside this review.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'
+publications:
+- doi: 10.1021/acs.analchem.5c03390
+  type: primary
+  citation: 'UCL-MetIsoLib: a high-resolution tandem-MS library for HILIC-based isomer-resolved
+    profiling'

@@ -1,0 +1,63 @@
+$schema: ../../schemas/tool.schema.json
+slug: omicsnet
+name: OmicsNet 2.0
+summary: A browser platform for assembling and exploring networks from selected molecular
+  lists and reference interaction data.
+description: Map metabolite lists together with molecular identifiers from complementary
+  layers.
+links:
+  primary: https://www.omicsnet.ca
+  documentation: https://www.omicsnet.ca
+resource_types:
+- software_application
+functions:
+  primary: multiomics_integration
+  capabilities:
+  - network_visualization
+platforms:
+- platform_independent
+analysis_types:
+- multiomics
+interfaces:
+- web_app
+access:
+  model: unknown
+  notes: Consult the linked project for access, dependencies and applicable data or
+    software terms.
+data:
+  input_types:
+  - compound_list
+  output_types:
+  - report
+  other_input_formats:
+  - Molecular identifiers from one or more supported omics layers
+  other_output_formats:
+  - Interaction networks and interactive visualizations
+common_uses:
+- Map metabolite lists together with molecular identifiers from complementary layers.
+scope:
+  designed_for:
+  - Map metabolite lists together with molecular identifiers from complementary layers.
+  not_designed_for:
+  - Graph edges reflect reference knowledge and are distinct from interactions measured
+    in the user's samples.
+  requirements:
+  - Use recognized identifiers and a WebGL-enabled browser for interactive views.
+  considerations:
+  - Graph edges reflect reference knowledge and are distinct from interactions measured
+    in the user's samples.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Editorial review of the linked project and its cited evidence on 2026-12-03.
+    Software execution and live service operation were outside this review.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'
+publications:
+- doi: 10.1093/nar/gkac376
+  type: primary
+  citation: 'OmicsNet 2.0: a web platform for multi-omics network visualization'

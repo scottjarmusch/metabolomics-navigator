@@ -1,0 +1,61 @@
+$schema: ../../schemas/tool.schema.json
+slug: msiannotator
+name: MSIannotator
+summary: A MATLAB workflow for assigning candidate metabolites to features in imaging
+  mass spectrometry.
+description: Compare spatial MS signals with supported reference candidates for follow-up.
+links:
+  primary: https://github.com/Yingzhu96/MSIannotator
+  documentation: https://github.com/Yingzhu96/MSIannotator#readme
+resource_types:
+- software_application
+functions:
+  primary: annotation_identification
+  capabilities:
+  - molecular_formula_prediction
+platforms:
+- imaging_ms
+analysis_types:
+- spatial_metabolomics
+interfaces:
+- matlab
+access:
+  model: source_available
+  notes: Consult the linked project for access, dependencies and applicable data or
+    software terms.
+data:
+  input_types:
+  - imaging_data
+  output_types:
+  - compound_list
+  other_input_formats:
+  - Imaging MS feature measurements and compatible database references
+  other_output_formats:
+  - Candidate annotations for spatial MS features
+common_uses:
+- Compare spatial MS signals with supported reference candidates for follow-up.
+scope:
+  designed_for:
+  - Compare spatial MS signals with supported reference candidates for follow-up.
+  not_designed_for:
+  - Database and mass evidence can remain ambiguous, particularly for isomers.
+  requirements:
+  - Use the required imaging feature format, mass tolerances and appropriate reference
+    database.
+  considerations:
+  - Database and mass evidence can remain ambiguous, particularly for isomers.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Editorial review of the linked project and its cited evidence on 2026-12-03.
+    Software execution and live service operation were outside this review.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'
+publications:
+- doi: 10.1021/acs.analchem.2c00557
+  type: primary
+  citation: 'MSIannotator: automated metabolite annotation for mass spectrometry imaging'

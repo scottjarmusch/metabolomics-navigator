@@ -1,0 +1,61 @@
+$schema: ../../schemas/tool.schema.json
+slug: linex2
+name: LINEX2⁠
+summary: A workflow for interpreting lipidomics results through reaction-aware lipid
+  networks.
+description: Explore relationships among lipid changes after mapping names to structural
+  annotations.
+links:
+  primary: https://gitlab.lrz.de/lipitum-projects/linex
+  documentation: https://gitlab.lrz.de/lipitum-projects/linex
+resource_types:
+- software_application
+functions:
+  primary: pathway_interpretation
+  capabilities:
+  - network_visualization
+platforms:
+- platform_independent
+analysis_types:
+- lipidomics
+interfaces:
+- web_app
+access:
+  model: unknown
+  notes: Consult the linked project for access, dependencies and applicable data or
+    software terms.
+data:
+  input_types:
+  - feature_table
+  output_types:
+  - pathway_data
+  other_input_formats:
+  - Lipid abundance data or lipid lists with group information
+  other_output_formats:
+  - Lipid reaction networks and associated analyses
+common_uses:
+- Explore relationships among lipid changes after mapping names to structural annotations.
+scope:
+  designed_for:
+  - Explore relationships among lipid changes after mapping names to structural annotations.
+  not_designed_for:
+  - Lipid identification level and reaction assumptions constrain the network.
+  requirements:
+  - Use supported lipid names and provide the metadata required by the selected analysis.
+  considerations:
+  - Lipid identification level and reaction assumptions constrain the network.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Editorial review of the linked project and its cited evidence on 2026-12-03.
+    Software execution and live service operation were outside this review.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'
+publications:
+- doi: 10.1093/bib/bbac572
+  type: primary
+  citation: 'LINEX2: lipid network exploration using biochemical reaction knowledge'

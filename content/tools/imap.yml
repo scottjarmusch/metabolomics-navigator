@@ -1,0 +1,63 @@
+$schema: ../../schemas/tool.schema.json
+slug: imap
+name: iMAP
+summary: A modular web workflow spanning metabolomics data preparation, feature selection
+  and statistical exploration.
+description: Combine processing and analysis steps suited to an exploratory study
+  or defined contrast.
+links:
+  primary: https://imap.metaboprofile.cloud/
+  documentation: https://imap.metaboprofile.cloud/
+resource_types:
+- software_application
+functions:
+  primary: statistics
+  capabilities:
+  - multivariate_statistics
+platforms:
+- platform_independent
+analysis_types:
+- metabolite_profiling
+interfaces:
+- web_app
+access:
+  model: unknown
+  notes: Consult the linked project for access, dependencies and applicable data or
+    software terms.
+data:
+  input_types:
+  - feature_table
+  output_types:
+  - statistical_results
+  other_input_formats:
+  - Processed metabolite abundances and sample metadata
+  other_output_formats:
+  - Statistical summaries and workflow plots
+common_uses:
+- Combine processing and analysis steps suited to an exploratory study or defined
+  contrast.
+scope:
+  designed_for:
+  - Combine processing and analysis steps suited to an exploratory study or defined
+    contrast.
+  not_designed_for:
+  - Review missing values, scaling and model choices before interpreting results.
+  requirements:
+  - Provide correctly matched sample and abundance data for the selected modules.
+  considerations:
+  - Review missing values, scaling and model choices before interpreting results.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Editorial review of the linked project and its cited evidence on 2026-12-03.
+    Software execution and live service operation were outside this review.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'
+publications:
+- doi: 10.3389/fchem.2021.659656
+  type: primary
+  citation: 'iMAP: a web platform for metabolomics data analysis'

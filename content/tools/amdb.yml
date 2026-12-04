@@ -1,0 +1,63 @@
+$schema: ../../schemas/tool.schema.json
+slug: amdb
+name: AMDB
+summary: A database of recorded metabolite concentrations from animal samples and
+  tissues.
+description: Compare reported quantitative profiles across selected species, tissues
+  or conditions.
+links:
+  primary: https://amdb.online/
+  documentation: https://amdb.online/
+resource_types:
+- database_knowledgebase
+functions:
+  primary: reference_data_search
+  capabilities:
+  - metadata_contextualization
+platforms:
+- multi_platform
+analysis_types:
+- metabolite_profiling
+interfaces:
+- web_app
+access:
+  model: unknown
+  notes: Consult the linked project for access, dependencies and applicable data or
+    software terms.
+data:
+  input_types:
+  - compound_list
+  output_types:
+  - feature_table
+  other_input_formats:
+  - Compound, animal species or tissue queries
+  other_output_formats:
+  - Quantitative metabolite measurements and context information
+common_uses:
+- Compare reported quantitative profiles across selected species, tissues or conditions.
+scope:
+  designed_for:
+  - Compare reported quantitative profiles across selected species, tissues or conditions.
+  not_designed_for:
+  - Reported concentrations can vary with sampling, extraction and quantification
+    methods.
+  requirements:
+  - Inspect measurement platform, tissue and units before comparing datasets.
+  considerations:
+  - Reported concentrations can vary with sampling, extraction and quantification
+    methods.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Editorial review of the linked project and its cited evidence on 2026-12-03.
+    Software execution and live service operation were outside this review.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'
+publications:
+- doi: 10.3390/metabo13101088
+  type: primary
+  citation: 'AMDB: the Animal Metabolite Database'

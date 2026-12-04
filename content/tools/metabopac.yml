@@ -1,0 +1,67 @@
+$schema: ../../schemas/tool.schema.json
+slug: metabopac
+name: MetaboPAC
+summary: A time-course analysis method for estimating concentration profiles from
+  relative abundance GC-MS measurements.
+description: Explore concentration estimates where supporting measurements and the
+  modelling assumptions are appropriate.
+links:
+  primary: https://github.com/gtStyLab/MetaboPAC
+  documentation: https://github.com/gtStyLab/MetaboPAC#readme
+resource_types:
+- software_application
+functions:
+  primary: quantification
+  capabilities:
+  - calibration_curve
+platforms:
+- gc_ms
+analysis_types:
+- metabolite_profiling
+interfaces:
+- matlab
+access:
+  model: source_available
+  notes: Consult the linked project for access, dependencies and applicable data or
+    software terms.
+data:
+  input_types:
+  - feature_table
+  output_types:
+  - statistical_results
+  other_input_formats:
+  - Relative abundance time courses and available concentration references
+  other_output_formats:
+  - Estimated concentration profiles
+common_uses:
+- Explore concentration estimates where supporting measurements and the modelling
+  assumptions are appropriate.
+scope:
+  designed_for:
+  - Explore concentration estimates where supporting measurements and the modelling
+    assumptions are appropriate.
+  not_designed_for:
+  - Inferred concentrations depend on calibration and model assumptions and require
+    independent checks.
+  requirements:
+  - Supply relative abundance time courses and a suitable mass-balance and kinetic
+    model.
+  considerations:
+  - Inferred concentrations depend on calibration and model assumptions and require
+    independent checks.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Editorial review of the linked project and its cited evidence on 2026-12-03.
+    Software execution and live service operation were outside this review.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'
+publications:
+- doi: 10.1039/D2MO00168C
+  type: primary
+  citation: Towards inferring absolute concentrations from relative abundance in time-course
+    GC-MS metabolomics data

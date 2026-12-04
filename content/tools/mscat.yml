@@ -1,0 +1,63 @@
+$schema: ../../schemas/tool.schema.json
+slug: mscat
+name: MSCAT
+summary: A searchable directory of metabolomics software with literature-derived leads
+  and curated tool metadata.
+description: The project used literature mining to nominate software names for curator
+  review. Researchers use the directory through a web search and filtering interface.
+links:
+  primary: https://mscat.metabolomicsworkbench.org/
+  documentation: https://doi.org/10.3390/metabo11100678
+resource_types:
+- database_knowledgebase
+functions:
+  primary: reference_data_search
+  capabilities:
+  - interactive_dashboard
+platforms:
+- platform_independent
+analysis_types:
+- metabolite_profiling
+interfaces:
+- web_app
+access:
+  model: free_web_service
+  notes: The reference directory is public. Each listed tool has its own access terms.
+data:
+  input_types:
+  - sample_metadata
+  output_types:
+  - report
+  other_input_formats:
+  - Software selection criteria entered as catalogue filters
+  other_output_formats:
+  - Matching catalogue records and aggregate visualizations
+publications:
+- doi: 10.3390/metabo11100678
+  type: primary
+  citation: 'MSCAT: A Machine Learning Assisted Catalog of Metabolomics Software Tools'
+common_uses:
+- Compare software candidates by characteristics such as workflow stage and supported
+  formats.
+scope:
+  designed_for:
+  - A searchable directory of metabolomics software with literature-derived leads
+    and curated tool metadata.
+  not_designed_for:
+  - Processing sample measurements or benchmarking the listed software.
+  requirements:
+  - A use case or workflow stage to guide the catalogue search.
+  considerations:
+  - Catalogue records reflect their curation date; confirm access and current input
+    compatibility at the originating project.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Reviewed the linked project documentation and primary publication on 2026-12-03.
+    This review did not include software execution or verification of service availability.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'

@@ -1,0 +1,64 @@
+$schema: ../../schemas/tool.schema.json
+slug: np-analyst
+name: NP Analyst
+summary: A platform for relating untargeted metabolomics measurements to sample-level
+  biological screening results.
+description: Prioritize ion features whose patterns are associated with a measured
+  activity.
+links:
+  primary: https://www.npanalyst.org/
+  documentation: https://www.npanalyst.org/
+resource_types:
+- software_application
+functions:
+  primary: multiomics_integration
+  capabilities:
+  - multivariate_statistics
+platforms:
+- lc_ms
+analysis_types:
+- untargeted
+interfaces:
+- web_app
+access:
+  model: unknown
+  notes: Consult the linked project for access, dependencies and applicable data or
+    software terms.
+data:
+  input_types:
+  - feature_table
+  output_types:
+  - statistical_results
+  other_input_formats:
+  - Aligned LC-MS features and matching biological activity measurements
+  other_output_formats:
+  - Feature-activity associations and interactive summaries
+common_uses:
+- Prioritize ion features whose patterns are associated with a measured activity.
+scope:
+  designed_for:
+  - Prioritize ion features whose patterns are associated with a measured activity.
+  not_designed_for:
+  - Correlated features can reflect co-occurrence and require follow-up to establish
+    activity.
+  requirements:
+  - Provide matched samples or fractions and suitable assay controls.
+  considerations:
+  - Correlated features can reflect co-occurrence and require follow-up to establish
+    activity.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Editorial review of the linked project and its cited evidence on 2026-12-03.
+    Software execution and live service operation were outside this review.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'
+publications:
+- doi: 10.1021/acscentsci.1c01108
+  type: primary
+  citation: 'NP Analyst: open online platform for integrating untargeted metabolomics
+    and biological screening data'

@@ -1,0 +1,67 @@
+$schema: ../../schemas/tool.schema.json
+slug: massspecgym
+name: MassSpecGym
+summary: An MS/MS spectrum-structure dataset and benchmark for molecular retrieval,
+  de novo generation and spectrum simulation.
+description: The benchmark defines three separate evaluation tasks. Its published
+  split is designed to test generalization to structurally distinct molecules.
+links:
+  primary: https://github.com/pluskal-lab/MassSpecGym
+  documentation: https://github.com/pluskal-lab/MassSpecGym#readme
+  repository: https://github.com/pluskal-lab/MassSpecGym
+resource_types:
+- data_repository
+functions:
+  primary: machine_learning
+  capabilities:
+  - spectral_data_io
+platforms:
+- lc_ms
+analysis_types:
+- untargeted
+interfaces:
+- python_package
+access:
+  model: open_source
+  license: MIT
+  notes: The listed license applies to the project code. Check terms for included
+    or external data and libraries.
+data:
+  input_types:
+  - spectra
+  output_types:
+  - statistical_results
+  other_input_formats:
+  - Benchmark MS/MS pairs, fixed splits and task-specific predictions
+  other_output_formats:
+  - Evaluation metrics for retrieval, generation or simulation
+common_uses:
+- Compare annotation models with documented data splits and evaluation metrics.
+scope:
+  designed_for:
+  - An MS/MS spectrum-structure dataset and benchmark for molecular retrieval, de
+    novo generation and spectrum simulation.
+  not_designed_for:
+  - Routine annotation of an experimental sample or validation of a metabolite identity.
+  requirements:
+  - Use the correct task definition, dataset version, split and candidate set where
+    applicable.
+  considerations:
+  - Avoid train/test leakage and check dataset and upstream library terms separately
+    from the benchmark code.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Reviewed the linked project documentation and primary publication on 2026-12-03.
+    This review did not include software execution or verification of service availability.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'
+resource_citations:
+- url: https://papers.neurips.cc/paper_files/paper/2024/file/c6c31413d5c53b7d1c343c1498734b0f-Paper-Datasets_and_Benchmarks_Track.pdf
+  type: documentation
+  citation: 'MassSpecGym: A benchmark for the discovery and identification of molecules
+    (NeurIPS 2024)'

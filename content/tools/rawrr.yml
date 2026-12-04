@@ -1,0 +1,67 @@
+$schema: ../../schemas/tool.schema.json
+slug: rawrr
+name: rawrr
+summary: A Bioconductor reader for directly accessing supported Thermo Fisher Orbitrap
+  RAW data and scan metadata in R.
+description: The package wraps Thermo Fisher RawFileReader and can be used from R
+  directly or through a compatible Bioconductor Spectra backend.
+links:
+  primary: https://github.com/fgcz/rawrr
+  documentation: https://bioconductor.org/packages/release/bioc/html/rawrr.html
+  repository: https://github.com/fgcz/rawrr
+resource_types:
+- programming_package
+functions:
+  primary: data_conversion
+  capabilities:
+  - spectral_data_io
+platforms:
+- lc_ms
+analysis_types:
+- metabolite_profiling
+interfaces:
+- r_package
+access:
+  model: open_source
+  license: GPL-3.0
+  notes: The R package is GPL-3.0. Thermo Fisher's RawFileReader is a separate dependency
+    with separate terms.
+data:
+  input_types:
+  - raw_instrument_data
+  output_types:
+  - spectra
+  other_input_formats:
+  - Supported Thermo Fisher Orbitrap RAW files
+  other_output_formats:
+  - R objects containing scans, chromatograms and instrument metadata
+publications:
+- doi: 10.1021/acs.jproteome.0c00866
+  type: primary
+  citation: 'Panse and Kockmann. The rawrr R Package: Direct Access to Orbitrap Data
+    and Beyond. Journal of Proteome Research (2021).'
+common_uses:
+- Retrieve spectra and instrument metadata without first exporting an intermediate
+  interchange file.
+scope:
+  designed_for:
+  - A Bioconductor reader for directly accessing supported Thermo Fisher Orbitrap
+    RAW data and scan metadata in R.
+  not_designed_for:
+  - Reading arbitrary vendors' raw formats or performing a full annotation workflow.
+  requirements:
+  - Compatible Thermo RAW files and the documented RawFileReader runtime dependencies.
+  considerations:
+  - The R code and vendor reader are separate components with separate terms; check
+    instrument and operating-system compatibility.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Reviewed the linked project documentation and primary publication on 2026-12-03.
+    This review did not include software execution or verification of service availability.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'

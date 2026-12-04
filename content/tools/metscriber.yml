@@ -1,0 +1,65 @@
+$schema: ../../schemas/tool.schema.json
+slug: metscriber
+name: metScribeR
+summary: A tool for curating LC-MS reference libraries with retention and spectral
+  evidence from reference measurements.
+description: Document reference-standard signals and review candidate adducts during
+  library construction.
+links:
+  primary: https://github.com/ncats/metScribeR
+  documentation: https://github.com/ncats/metScribeR#readme
+resource_types:
+- programming_package
+functions:
+  primary: data_management_sharing
+  capabilities:
+  - reference_spectrum_selection
+platforms:
+- lc_ms
+analysis_types:
+- metabolite_profiling
+interfaces:
+- r_package
+access:
+  model: source_available
+  notes: Consult the linked project for access, dependencies and applicable data or
+    software terms.
+data:
+  input_types:
+  - spectra
+  output_types:
+  - spectral_library
+  other_input_formats:
+  - Standard measurements with retention and spectral evidence
+  other_output_formats:
+  - Curated compound reference records and quality information
+common_uses:
+- Document reference-standard signals and review candidate adducts during library
+  construction.
+scope:
+  designed_for:
+  - Document reference-standard signals and review candidate adducts during library
+    construction.
+  not_designed_for:
+  - A reference library reflects its acquisition method and the evidence captured
+    when curating it.
+  requirements:
+  - Use compatible reference measurements and prepare the documented tracking information.
+  considerations:
+  - A reference library reflects its acquisition method and the evidence captured
+    when curating it.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Editorial review of the linked project and its cited evidence on 2026-12-03.
+    Software execution and live service operation were outside this review.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'
+publications:
+- doi: 10.1021/acs.jproteome.5c00548
+  type: primary
+  citation: 'metScribeR: building metabolite reference libraries from LC-MS measurements'

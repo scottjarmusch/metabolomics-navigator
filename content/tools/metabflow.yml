@@ -1,0 +1,63 @@
+$schema: ../../schemas/tool.schema.json
+slug: metabflow
+name: MetabFlow
+summary: A database of exogenous natural products and documented enzyme- or microbiota-mediated
+  transformations.
+description: Trace reported metabolic relationships and find literature for compounds
+  of interest.
+links:
+  primary: https://bddg.hznu.edu.cn/metabflow/
+  documentation: https://bddg.hznu.edu.cn/metabflow/
+resource_types:
+- database_knowledgebase
+functions:
+  primary: reference_data_search
+  capabilities:
+  - metadata_contextualization
+platforms:
+- platform_independent
+analysis_types:
+- metabolite_profiling
+interfaces:
+- web_app
+access:
+  model: unknown
+  notes: Consult the linked project for access, dependencies and applicable data or
+    software terms.
+data:
+  input_types:
+  - compound_list
+  output_types:
+  - pathway_data
+  other_input_formats:
+  - Natural-product names or related compound queries
+  other_output_formats:
+  - Curated compounds, transformation links and source records
+common_uses:
+- Trace reported metabolic relationships and find literature for compounds of interest.
+scope:
+  designed_for:
+  - Trace reported metabolic relationships and find literature for compounds of interest.
+  not_designed_for:
+  - A reported transformation does not demonstrate that it occurs in your sample or
+    experimental conditions.
+  requirements:
+  - Start with a compound or transformation covered by the database.
+  considerations:
+  - A reported transformation does not demonstrate that it occurs in your sample or
+    experimental conditions.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Editorial review of the linked project and its cited evidence on 2026-12-03.
+    Software execution and live service operation were outside this review.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'
+publications:
+- doi: 10.1093/nar/gkaf1220
+  type: primary
+  citation: 'MetabFlow: a comprehensive metabolic map for exogenous natural products'

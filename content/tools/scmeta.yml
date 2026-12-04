@@ -1,0 +1,59 @@
+$schema: ../../schemas/tool.schema.json
+slug: scmeta
+name: SCMeTA
+summary: A toolkit for processing and exploring single-cell metabolomics measurements.
+description: Organize cell-level signals and inspect downstream patterns after preprocessing.
+links:
+  primary: https://github.com/ChenLab/SCMeTA
+  documentation: https://www.sc-meta.com/
+resource_types:
+- programming_package
+functions:
+  primary: preprocessing
+  capabilities:
+  - feature_selection
+platforms:
+- multi_platform
+analysis_types:
+- spatial_metabolomics
+interfaces:
+- python_package
+access:
+  model: source_available
+  notes: Consult the linked project for access, dependencies and applicable data or
+    software terms.
+data:
+  input_types:
+  - feature_table
+  output_types:
+  - statistical_results
+  other_input_formats:
+  - Single-cell MS feature measurements in the documented format
+  other_output_formats:
+  - Processed cell-level profiles and downstream summaries
+common_uses:
+- Organize cell-level signals and inspect downstream patterns after preprocessing.
+scope:
+  designed_for:
+  - Organize cell-level signals and inspect downstream patterns after preprocessing.
+  not_designed_for:
+  - Dropout, cell handling and background can influence cell-level comparisons.
+  requirements:
+  - Provide compatible feature or signal measurements and cell metadata.
+  considerations:
+  - Dropout, cell handling and background can influence cell-level comparisons.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Editorial review of the linked project and its cited evidence on 2026-12-03.
+    Software execution and live service operation were outside this review.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'
+publications:
+- doi: 10.1093/bioinformatics/btae545
+  type: primary
+  citation: 'SCMeTA: software for single-cell metabolomics data analysis'

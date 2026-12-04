@@ -1,0 +1,63 @@
+$schema: ../../schemas/tool.schema.json
+slug: msigen
+name: MSIGen
+summary: A Python workflow for extracting ion images from compatible mass spectrometry
+  imaging acquisitions.
+description: Generate spatial maps for selected ion signals and review extraction
+  settings.
+links:
+  primary: https://github.com/LabLaskin/MSIGen
+  documentation: https://github.com/LabLaskin/MSIGen#readme
+resource_types:
+- programming_package
+functions:
+  primary: visualization_reporting
+  capabilities:
+  - spectral_data_io
+platforms:
+- imaging_ms
+analysis_types:
+- spatial_metabolomics
+interfaces:
+- python_package
+access:
+  model: source_available
+  notes: Consult the linked project for access, dependencies and applicable data or
+    software terms.
+data:
+  input_types:
+  - imaging_data
+  output_types:
+  - report
+  other_input_formats:
+  - Supported imaging mass spectrometry data and target settings
+  other_output_formats:
+  - Spatial ion-intensity images and corresponding results
+common_uses:
+- Generate spatial maps for selected ion signals and review extraction settings.
+scope:
+  designed_for:
+  - Generate spatial maps for selected ion signals and review extraction settings.
+  not_designed_for:
+  - Similar masses can yield overlapping images when mass or fragmentation evidence
+    is insufficient.
+  requirements:
+  - Provide compatible data files and acquisition or target information.
+  considerations:
+  - Similar masses can yield overlapping images when mass or fragmentation evidence
+    is insufficient.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Editorial review of the linked project and its cited evidence on 2026-12-03.
+    Software execution and live service operation were outside this review.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'
+publications:
+- doi: 10.1021/jasms.4c00178
+  type: primary
+  citation: 'MSIGen: generating images from mass spectrometry imaging data'

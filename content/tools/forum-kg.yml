@@ -1,0 +1,63 @@
+$schema: ../../schemas/tool.schema.json
+slug: forum-kg
+name: FORUM
+summary: A knowledge graph that federates chemical and biomedical concepts from public
+  databases and literature.
+description: Find documented associations and trace them back to their sources.
+links:
+  primary: https://github.com/eMetaboHUB/Forum-DiseasesChem
+  documentation: https://github.com/eMetaboHUB/Forum-DiseasesChem#readme
+resource_types:
+- database_knowledgebase
+functions:
+  primary: reference_data_search
+  capabilities:
+  - metadata_contextualization
+platforms:
+- platform_independent
+analysis_types:
+- multiomics
+interfaces:
+- web_app
+access:
+  model: unknown
+  notes: Consult the linked project for access, dependencies and applicable data or
+    software terms.
+data:
+  input_types:
+  - compound_list
+  output_types:
+  - pathway_data
+  other_input_formats:
+  - Chemical identifiers or biomedical concept queries
+  other_output_formats:
+  - Literature-linked associations and graph query results
+common_uses:
+- Find documented associations and trace them back to their sources.
+scope:
+  designed_for:
+  - Find documented associations and trace them back to their sources.
+  not_designed_for:
+  - Literature co-annotation and biomedical associations do not demonstrate causal
+    mechanisms.
+  requirements:
+  - Use supported identifiers and inspect the sources underlying graph associations.
+  considerations:
+  - Literature co-annotation and biomedical associations do not demonstrate causal
+    mechanisms.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Editorial review of the linked project and its cited evidence on 2026-12-03.
+    Software execution and live service operation were outside this review.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'
+publications:
+- doi: 10.1093/bioinformatics/btab627
+  type: primary
+  citation: 'FORUM: a knowledge graph to extract associations between chemicals and
+    biomedical concepts'

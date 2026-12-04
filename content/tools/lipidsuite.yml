@@ -1,0 +1,60 @@
+$schema: ../../schemas/tool.schema.json
+slug: lipidsuite
+name: LipidSuite
+summary: A web server for statistical analysis and visualization of processed lipidomics
+  data.
+description: Explore lipid profiles from supported targeted or untargeted result tables.
+links:
+  primary: https://suite.lipidr.org/
+  documentation: https://suite.lipidr.org/
+resource_types:
+- software_application
+functions:
+  primary: statistics
+  capabilities:
+  - multivariate_statistics
+platforms:
+- platform_independent
+analysis_types:
+- lipidomics
+interfaces:
+- web_app
+access:
+  model: unknown
+  notes: Consult the linked project for access, dependencies and applicable data or
+    software terms.
+data:
+  input_types:
+  - feature_table
+  output_types:
+  - statistical_results
+  other_input_formats:
+  - Skyline CSV, Metabolomics Workbench mwTab or a numerical matrix
+  other_output_formats:
+  - Lipidomics exploratory plots and statistical results
+common_uses:
+- Explore lipid profiles from supported targeted or untargeted result tables.
+scope:
+  designed_for:
+  - Explore lipid profiles from supported targeted or untargeted result tables.
+  not_designed_for:
+  - Results depend on normalization, lipid naming and upstream annotation quality.
+  requirements:
+  - Supply an accepted file type and the matching sample design.
+  considerations:
+  - Results depend on normalization, lipid naming and upstream annotation quality.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Editorial review of the linked project and its cited evidence on 2026-12-03.
+    Software execution and live service operation were outside this review.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'
+publications:
+- doi: 10.1093/nar/gkab327
+  type: primary
+  citation: 'LipidSuite: a web server for lipidomics data analysis'

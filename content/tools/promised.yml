@@ -1,0 +1,69 @@
+$schema: ../../schemas/tool.schema.json
+slug: promised
+name: PROMISed
+summary: A Shiny app for processing fractionation profiles and exploring candidate
+  interaction networks from co-fractionation MS.
+description: The app supports profile normalization, decomposition of complex elution
+  profiles into peaks, and comparison of peak pairs from separate measurement layers.
+links:
+  primary: https://github.com/DennisSchlossarek/PROMISed
+  documentation: https://github.com/DennisSchlossarek/PROMISed#readme
+  repository: https://github.com/DennisSchlossarek/PROMISed
+resource_types:
+- software_application
+functions:
+  primary: multiomics_integration
+  capabilities:
+  - network_visualization
+platforms:
+- lc_ms
+analysis_types:
+- multiomics
+interfaces:
+- web_app
+access:
+  model: open_source
+  license: MIT
+  notes: The repository documents local Shiny and container options. Check dependencies
+    or hosted service availability for your setup.
+data:
+  input_types:
+  - feature_table
+  output_types:
+  - statistical_results
+  other_input_formats:
+  - Fraction intensity tables with matching fraction and replicate labels
+  other_output_formats:
+  - Resolved elution peaks, co-fractionating pairs and network visualizations
+publications:
+- doi: 10.1016/j.csbj.2021.08.042
+  type: primary
+  citation: 'PROMISed: A novel web-based tool to facilitate analysis and visualization
+    of the molecular interaction networks from co-fractionation mass spectrometry
+    experiments'
+common_uses:
+- Normalize comparable profiles, resolve elution peaks and inspect nominated protein-metabolite
+  pairs.
+scope:
+  designed_for:
+  - A Shiny app for processing fractionation profiles and exploring candidate interaction
+    networks from co-fractionation MS.
+  not_designed_for:
+  - Proving direct binding from co-elution or replacing orthogonal validation.
+  requirements:
+  - Quantified profiles on matched fractions and preprocessing choices appropriate
+    to each measurement layer.
+  considerations:
+  - Association scores are sensitive to peak resolution and profile processing; validate
+    prioritized pairs independently.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Reviewed the linked project documentation and primary publication on 2026-12-03.
+    This review did not include software execution or verification of service availability.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'

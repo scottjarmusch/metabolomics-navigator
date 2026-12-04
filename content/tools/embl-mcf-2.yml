@@ -1,0 +1,64 @@
+$schema: ../../schemas/tool.schema.json
+slug: embl-mcf-2
+name: EMBL-MCF 2.0
+summary: A reference library associated with EMBL's low-adsorption HILIC LC-MS/MS
+  method for metabolite profiling.
+description: Check spectra against experimentally characterized reference compounds
+  and method metadata.
+links:
+  primary: https://www.embl.org/groups/metabolomics/instrumentation-and-software/#MCF-library
+  documentation: https://www.embl.org/groups/metabolomics/instrumentation-and-software/#MCF-library
+resource_types:
+- spectral_library
+functions:
+  primary: annotation_identification
+  capabilities:
+  - library_matching
+platforms:
+- lc_ms
+analysis_types:
+- metabolite_profiling
+interfaces:
+- web_app
+access:
+  model: unknown
+  notes: Consult the linked project for access, dependencies and applicable data or
+    software terms.
+data:
+  input_types:
+  - spectra
+  output_types:
+  - spectral_library
+  other_input_formats:
+  - LC-MS/MS spectra and relevant chromatographic metadata
+  other_output_formats:
+  - Reference spectra and HILIC method information
+common_uses:
+- Check spectra against experimentally characterized reference compounds and method
+  metadata.
+scope:
+  designed_for:
+  - Check spectra against experimentally characterized reference compounds and method
+    metadata.
+  not_designed_for:
+  - Retention times transfer only when relevant chromatographic conditions align.
+  requirements:
+  - Compare acquisition and chromatography with the documented reference method.
+  considerations:
+  - Retention times transfer only when relevant chromatographic conditions align.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Editorial review of the linked project and its cited evidence on 2026-12-03.
+    Software execution and live service operation were outside this review.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'
+publications:
+- doi: 10.1007/s11306-024-02176-1
+  type: primary
+  citation: 'EMBL-MCF 2.0: an LC-MS/MS method and corresponding library for high-confidence
+    targeted and untargeted metabolomics using low-adsorption HILIC chromatography'

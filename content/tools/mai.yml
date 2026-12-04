@@ -1,0 +1,68 @@
+$schema: ../../schemas/tool.schema.json
+slug: mai
+name: MAI
+summary: An R package that classifies missingness into modelled mechanisms before
+  applying corresponding imputation methods.
+description: A random forest groups likely MCAR and MAR entries together and distinguishes
+  them from predicted MNAR entries. The workflow applies different imputation methods
+  to the two groups.
+links:
+  primary: https://bioconductor.org/packages/release/bioc/html/MAI.html
+  documentation: https://bioconductor.org/packages/release/bioc/vignettes/MAI/inst/doc/UsingMAI.html
+resource_types:
+- programming_package
+functions:
+  primary: preprocessing
+  capabilities:
+  - multivariate_statistics
+platforms:
+- platform_independent
+analysis_types:
+- untargeted
+interfaces:
+- r_package
+access:
+  model: open_source
+  license: GPL-3.0
+  notes: The listed license applies to the project code. Check terms for included
+    or external data and libraries.
+data:
+  input_types:
+  - feature_table
+  output_types:
+  - feature_table
+  other_input_formats:
+  - R metabolite intensity matrix with missing values
+  other_output_formats:
+  - Imputed intensity matrix and information from the imputation workflow
+publications:
+- doi: 10.1186/s12859-022-04659-1
+  type: primary
+  citation: 'Mechanism-aware imputation: a two-step approach in handling missing values
+    in metabolomics'
+common_uses:
+- Compare a mechanism-aware approach with simpler missing-data treatments in a sensitivity
+  analysis.
+scope:
+  designed_for:
+  - An R package that classifies missingness into modelled mechanisms before applying
+    corresponding imputation methods.
+  not_designed_for:
+  - Recovery of true unobserved values or definitive proof of a missingness mechanism.
+  requirements:
+  - An aligned feature matrix with missing values retained and a compatible Bioconductor
+    installation.
+  considerations:
+  - Mechanism predictions depend on data and assumptions; assess whether conclusions
+    change with the imputation method.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Reviewed the linked project documentation and primary publication on 2026-12-03.
+    This review did not include software execution or verification of service availability.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'
