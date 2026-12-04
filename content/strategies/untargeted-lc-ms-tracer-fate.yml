@@ -1,0 +1,67 @@
+$schema: ../../schemas/strategy.schema.json
+slug: untargeted-lc-ms-tracer-fate
+name: Untargeted LC–MS profiling of tracer-derived metabolites
+summary: Use paired native and carbon-13 tracer signals to discover metabolite features
+  that retain tracer atoms without a predefined product list.
+publication:
+  title: Untargeted Profiling of Tracer-Derived Metabolites Using Stable Isotopic
+    Labeling and Fast Polarity-Switching LC–ESI-HRMS
+  doi: 10.1021/ac503290j
+  year: 2014
+  journal: Analytical Chemistry
+purpose:
+  primary: stable_isotope_tracing
+platforms:
+- lc_ms
+analysis_types:
+- stable_isotope_tracing
+components:
+- data_acquisition
+- preprocessing
+- biological_validation
+ask_keywords:
+- tracer derived metabolites
+- untargeted tracer fate
+- products retain tracer carbon
+- discover tracer products
+- carbon 13 tracer products
+workflow_steps:
+- title: Design the tracer and controls
+  description: Choose a defined native and carbon-13-labelled precursor and matched
+    controls that help distinguish tracer-derived signals from background.
+- title: Acquire isotope-resolved LC-HRMS
+  description: Collect chromatograms with sufficient resolving power and sampling
+    density to compare native and labelled peaks.
+- title: Detect and group paired ions
+  description: Filter candidate pairs by expected mass separation, co-elution and
+    peak-shape agreement. Group redundant ions before interpreting candidate products.
+  tool_slugs:
+  - metextract-ii
+- title: Follow up candidate products
+  description: Use MS/MS and standards where available to distinguish structural candidates
+    and interpret tracer retention.
+tools:
+- slug: metextract-ii
+  role: Later TracExtract implementation of automated native/labelled feature extraction.
+resources:
+  method_available: true
+  method_url: https://doi.org/10.1021/ac503290j
+scope:
+  requirements:
+  - A defined carbon-13 tracer with a native counterpart, suitable controls, and isotope-resolved
+    LC-HRMS data.
+  considerations:
+  - Detectability depends on enrichment, chromatographic signal and the allowed retained-atom
+    range. Tracer retention alone does not determine absolute flux or establish a
+    unique route.
+provenance:
+  submitted_by: curator
+  author_verified: false
+  notes: Kluger et al., experimental and computational workflow. TracExtract in the
+    later MetExtract II suite documents the implementation lineage (10.1021/acs.analchem.7b02518).
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'

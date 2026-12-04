@@ -20,6 +20,9 @@ class Cards(HTMLParser):
             self.tools.append({k[5:]: v for k, v in attrs if k.startswith('data-')})
 
 CASES = [
+    ('Use hydrogen deuterium exchange to count labile hydrogens', 'Hydrogen–deuterium exchange to narrow metabolite structures', None),
+    ('Find protein metabolite interactions with native co-fractionation', 'Native co-fractionation to nominate protein–metabolite interactions', None),
+    ('Find tracer derived metabolites using LC-MS', 'Untargeted LC–MS profiling of tracer-derived metabolites', None),
     ('find metabolite differences in bulk soil samples', None, 'comparison'),
     ('Find metabolite differences without MS/MS spectra', None, 'missing input'),
     ('Compare metabolite abundances between treated and control plasma samples', None, 'comparison'),
