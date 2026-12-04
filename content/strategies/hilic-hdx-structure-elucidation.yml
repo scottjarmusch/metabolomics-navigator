@@ -1,0 +1,67 @@
+$schema: ../../schemas/strategy.schema.json
+slug: hilic-hdx-structure-elucidation
+name: Hydrogen–deuterium exchange to narrow metabolite structures
+summary: Use paired conventional and hydrogen–deuterium exchange HILIC-MS runs to
+  constrain candidate structures for an unknown polar metabolite.
+publication:
+  title: Hydrophilic Interaction Liquid Chromatography–Hydrogen/Deuterium Exchange–Mass
+    Spectrometry (HILIC-HDX-MS) for Untargeted Metabolomics
+  doi: 10.3390/ijms25052899
+  year: 2024
+  journal: International Journal of Molecular Sciences
+purpose:
+  primary: structure_elucidation
+platforms:
+- lc_ms
+analysis_types:
+- untargeted
+components:
+- data_acquisition
+- annotation
+- biological_validation
+ask_keywords:
+- hydrogen deuterium exchange
+- HILIC HDX
+- exchangeable hydrogens
+- labile hydrogens
+workflow_steps:
+- title: Acquire paired HILIC-MS data
+  description: Measure the same extract with conventional and deuterated HILIC-MS
+    and inspect exchange behavior with reference compounds.
+- title: Generate candidate structures
+  description: Use accurate mass, isotope patterns and MS/MS to propose formulas and
+    candidate structures.
+  tool_slugs:
+  - ms-dial
+  - ms-finder
+- title: Apply the exchange constraint
+  description: Compare paired ion envelopes, accounting for the ion adduct, and retain
+    candidates consistent with the observed labile-hydrogen count.
+- title: Confirm a candidate
+  description: Compare retention and spectra with an authentic standard when available.
+tools:
+- slug: ms-dial
+  role: Provides MS1 isotope information and MS/MS for candidate elucidation.
+- slug: ms-finder
+  role: Generates structural candidates evaluated against the exchange constraint.
+resources:
+  method_available: true
+  method_url: https://doi.org/10.3390/ijms25052899
+scope:
+  requirements:
+  - Paired conventional and deuterated HILIC-MS data from the same material, interpretable
+    ion envelopes and candidate structures.
+  considerations:
+  - Partial exchange and pH dependence can bias counts. Different structures can share
+    the same count.
+provenance:
+  submitted_by: curator
+  author_verified: false
+  notes: Cajka et al., Figure 1 and sections 2.2–2.3. The worked example combines
+    exchange information with MS/MS and reference standards.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'

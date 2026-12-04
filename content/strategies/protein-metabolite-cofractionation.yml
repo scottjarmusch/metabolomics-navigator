@@ -1,0 +1,68 @@
+$schema: ../../schemas/strategy.schema.json
+slug: protein-metabolite-cofractionation
+name: Native co-fractionation to nominate protein–metabolite interactions
+summary: Compare native size-exclusion elution profiles measured by proteomics and
+  metabolomics to prioritize possible protein–metabolite partners.
+publication:
+  title: PROMIS, global analysis of PROtein–metabolite interactions using size separation
+    in Arabidopsis thaliana
+  doi: 10.1074/jbc.RA118.003351
+  year: 2018
+  journal: Journal of Biological Chemistry
+purpose:
+  primary: biomolecular_interactions
+platforms:
+- lc_ms
+analysis_types:
+- multiomics
+components:
+- data_acquisition
+- chromatography
+- biological_validation
+ask_keywords:
+- protein metabolite interactions
+- protein metabolite binding
+- native co-fractionation
+- size exclusion coelution
+- PROMIS
+workflow_steps:
+- title: Preserve and fractionate native complexes
+  description: Separate a native extract by size exclusion and retain matched fractions
+    for both molecular readouts.
+- title: Build paired elution profiles
+  description: Measure proteins and small molecules across fractions and compare the
+    profiles of resolved peaks.
+- title: Prioritize and validate partners
+  description: Select reproducible co-elution candidates for follow-up with affinity
+    purification or another orthogonal interaction assay.
+tools: []
+implementations:
+- title: 'PROMISed: A web-based tool for co-fractionation mass spectrometry'
+  year: 2021
+  doi: 10.1016/j.csbj.2021.08.042
+  relationship: extension
+  summary: The software paper demonstrates profile processing, co-elution scoring and
+    network inspection on co-fractionation datasets including the PROMIS data.
+  tool_slugs:
+  - promised
+resources:
+  method_available: true
+  method_url: https://doi.org/10.1074/jbc.RA118.003351
+scope:
+  requirements:
+  - A native extract with preserved complexes, mapped size-exclusion fractions, and
+    matched MS proteomics and metabolomics profiles.
+  considerations:
+  - Unrelated molecules may co-elute and weak interactions may dissociate during separation.
+    Orthogonal assays are needed to establish interaction or direct binding.
+provenance:
+  submitted_by: curator
+  author_verified: false
+  notes: 'Veyel et al., Figure 1 and affinity validation. Earlier size-separation
+    antecedent: https://doi.org/10.1038/srep42387.'
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'
