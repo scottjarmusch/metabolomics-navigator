@@ -1,0 +1,68 @@
+$schema: ../../schemas/tool.schema.json
+slug: cyclobranch
+name: CycloBranch
+summary: A desktop mass-spectrometry workbench with small-molecule chromatogram extraction
+  and quantitation modes.
+description: The LC-MS quantitation workflow extracts target chromatograms from accurate-mass
+  data. The project also documents separate dereplication and imaging workflows.
+links:
+  primary: https://ms.biomed.cas.cz/cyclobranch
+  documentation: https://github.com/novak-jiri/cyclobranch#readme
+  repository: https://github.com/novak-jiri/cyclobranch
+resource_types:
+- software_application
+functions:
+  primary: quantification
+  capabilities:
+  - chromatogram_building
+platforms:
+- lc_ms
+analysis_types:
+- targeted
+interfaces:
+- desktop_gui
+access:
+  model: open_source
+  license: GPL-3.0
+  notes: The listed license applies to the project code. Check terms for included
+    or external data and libraries.
+data:
+  input_types:
+  - raw_instrument_data
+  output_types:
+  - feature_table
+  other_input_formats:
+  - mzML, mzXML or supported vendor data plus target definitions
+  other_output_formats:
+  - Extracted chromatograms and target-level quantitative results
+publications:
+- doi: 10.1177/14690667231164766
+  type: primary
+  citation: Quantitation of small molecules from liquid chromatography-mass spectrometric
+    accurate mass datasets using CycloBranch
+common_uses:
+- Review extracted chromatograms and quantify selected ions in compatible accurate-mass
+  LC-MS files.
+scope:
+  designed_for:
+  - A desktop mass-spectrometry workbench with small-molecule chromatogram extraction
+    and quantitation modes.
+  not_designed_for:
+  - Treating accurate-mass agreement alone as proof of small-molecule identity.
+  requirements:
+  - Appropriate target definitions and compatible input data; use standards when absolute
+    quantitation is needed.
+  considerations:
+  - Inspect peak integration, co-elution and calibration before interpreting concentration
+    estimates.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Reviewed the linked project documentation and primary publication on 2026-12-03.
+    This review did not include software execution or verification of service availability.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'

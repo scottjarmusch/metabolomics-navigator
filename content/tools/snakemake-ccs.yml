@@ -1,0 +1,65 @@
+$schema: ../../schemas/tool.schema.json
+slug: snakemake-ccs
+name: Snakemake CCS
+summary: A workflow for reproducibly processing molecular structures and generating
+  collision cross section predictions.
+description: Use model-based CCS estimates as an orthogonal candidate filter for ion
+  mobility data.
+links:
+  primary: https://github.com/DasSusanta/snakemake_ccs
+  documentation: https://github.com/DasSusanta/snakemake_ccs#readme
+resource_types:
+- software_application
+functions:
+  primary: annotation_identification
+  capabilities:
+  - ccs_prediction
+platforms:
+- lc_ms
+analysis_types:
+- untargeted
+interfaces:
+- command_line
+access:
+  model: source_available
+  notes: Consult the linked project for access, dependencies and applicable data or
+    software terms.
+data:
+  input_types:
+  - molecular_structures
+  output_types:
+  - statistical_results
+  other_input_formats:
+  - Supported molecular structures and prediction settings
+  other_output_formats:
+  - Predicted collision cross sections and molecular properties
+common_uses:
+- Use model-based CCS estimates as an orthogonal candidate filter for ion mobility
+  data.
+scope:
+  designed_for:
+  - Use model-based CCS estimates as an orthogonal candidate filter for ion mobility
+    data.
+  not_designed_for:
+  - Predicted CCS must be interpreted with the ion form, method and uncertainty in
+    view.
+  requirements:
+  - Set up the documented Snakemake dependencies and supported molecular input definitions.
+  considerations:
+  - Predicted CCS must be interpreted with the ion form, method and uncertainty in
+    view.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Editorial review of the linked project and its cited evidence on 2026-12-03.
+    Software execution and live service operation were outside this review.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'
+publications:
+- doi: 10.1021/acs.jcim.3c00890
+  type: primary
+  citation: A Snakemake workflow for predicting collision cross sections

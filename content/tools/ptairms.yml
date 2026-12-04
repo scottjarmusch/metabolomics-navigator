@@ -1,0 +1,67 @@
+$schema: ../../schemas/tool.schema.json
+slug: ptairms
+name: ptairMS
+summary: A Bioconductor package for detecting, deconvolving and quantifying PTR-TOF-MS
+  signals, including exhaled breath time series.
+description: The workflow detects peaks across mass and time and aligns signals across
+  samples. Its breath analysis can separate exhalation-related features from background.
+links:
+  primary: https://bioconductor.org/packages/release/bioc/html/ptairMS.html
+  documentation: https://bioconductor.org/packages/release/bioc/vignettes/ptairMS/inst/doc/ptairMS.html
+resource_types:
+- programming_package
+functions:
+  primary: preprocessing
+  capabilities:
+  - spectral_deconvolution
+platforms:
+- direct_infusion_ms
+analysis_types:
+- volatilomics
+interfaces:
+- r_package
+access:
+  model: open_source
+  license: GPL-3.0
+  notes: The listed license applies to the project code. Check terms for included
+    or external data and libraries.
+data:
+  input_types:
+  - raw_instrument_data
+  output_types:
+  - feature_table
+  other_input_formats:
+  - PTR-TOF-MS HDF5 measurements with acquisition metadata
+  other_output_formats:
+  - Quantified peak table as an R ExpressionSet and accompanying quality metrics
+publications:
+- doi: 10.1093/bioinformatics/btac031
+  type: primary
+  citation: 'ptairMS: real-time processing and analysis of PTR-TOF-MS data for biomarker
+    discovery in exhaled breath'
+common_uses:
+- Extract aligned volatile-feature measurements from compatible PTR-TOF-MS acquisitions.
+scope:
+  designed_for:
+  - A Bioconductor package for detecting, deconvolving and quantifying PTR-TOF-MS
+    signals, including exhaled breath time series.
+  not_designed_for:
+  - Generic LC-MS peak picking or using an accurate mass alone to establish a volatile
+    compound's identity.
+  requirements:
+  - PTR-TOF-MS HDF5 inputs and suitable calibration and sample information for the
+    acquisition.
+  considerations:
+  - Inspect calibration and acquisition conditions when comparing concentrations or
+    assigning candidate volatile compounds.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Reviewed the linked project documentation and primary publication on 2026-12-03.
+    This review did not include software execution or verification of service availability.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'

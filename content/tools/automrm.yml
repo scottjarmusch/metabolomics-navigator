@@ -1,0 +1,63 @@
+$schema: ../../schemas/tool.schema.json
+slug: automrm
+name: automRm
+summary: A targeted MS workflow for automating peak processing of multiple reaction
+  monitoring measurements.
+description: Integrate targeted transition traces and inspect assignments before quantitation.
+links:
+  primary: https://gitlab.gwdg.de/joerg.buescher/automrm
+  documentation: https://gitlab.gwdg.de/joerg.buescher/automrm
+resource_types:
+- programming_package
+functions:
+  primary: quantification
+  capabilities:
+  - peak_detection
+platforms:
+- lc_ms
+analysis_types:
+- targeted
+interfaces:
+- r_package
+access:
+  model: unknown
+  notes: Consult the linked project for access, dependencies and applicable data or
+    software terms.
+data:
+  input_types:
+  - raw_instrument_data
+  output_types:
+  - feature_table
+  other_input_formats:
+  - Targeted LC-MRM measurements and transition definitions
+  other_output_formats:
+  - Excel peak integration reports and PDF inspection plots
+common_uses:
+- Integrate targeted transition traces and inspect assignments before quantitation.
+scope:
+  designed_for:
+  - Integrate targeted transition traces and inspect assignments before quantitation.
+  not_designed_for:
+  - Peak integration and transition selection should be reviewed where interference
+    is present.
+  requirements:
+  - Provide the documented file format and transition information for the assay.
+  considerations:
+  - Peak integration and transition selection should be reviewed where interference
+    is present.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Editorial review of the linked project and its cited evidence on 2026-12-03.
+    Software execution and live service operation were outside this review.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'
+publications:
+- doi: 10.1021/acs.analchem.1c05224
+  type: primary
+  citation: 'automRm: An R Package for Fully Automatic LC-QQQ-MS Data Preprocessing
+    Powered by Machine Learning'

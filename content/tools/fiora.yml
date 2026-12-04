@@ -1,0 +1,64 @@
+$schema: ../../schemas/tool.schema.json
+slug: fiora
+name: FIORA
+summary: A graph neural network that predicts tandem mass spectra by modeling local
+  fragmentation events.
+description: Generate in silico spectra for comparison when experimental reference
+  spectra are sparse.
+links:
+  primary: https://github.com/BAMeScience/fiora
+  documentation: https://github.com/BAMeScience/fiora#readme
+resource_types:
+- programming_package
+functions:
+  primary: spectral_analysis
+  capabilities:
+  - in_silico_spectra
+platforms:
+- lc_ms
+analysis_types:
+- untargeted
+interfaces:
+- python_package
+access:
+  model: source_available
+  notes: Consult the linked project for access, dependencies and applicable data or
+    software terms.
+data:
+  input_types:
+  - molecular_structures
+  output_types:
+  - spectra
+  other_input_formats:
+  - Candidate structures with model-supported ion and acquisition settings
+  other_output_formats:
+  - Predicted tandem mass spectra
+common_uses:
+- Generate in silico spectra for comparison when experimental reference spectra are
+  sparse.
+scope:
+  designed_for:
+  - Generate in silico spectra for comparison when experimental reference spectra
+    are sparse.
+  not_designed_for:
+  - Predicted spectra depend on model coverage and do not confirm a candidate structure.
+  requirements:
+  - Use supported molecular and acquisition settings and appropriate model weights.
+  considerations:
+  - Predicted spectra depend on model coverage and do not confirm a candidate structure.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Editorial review of the linked project and its cited evidence on 2026-12-03.
+    Software execution and live service operation were outside this review.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'
+publications:
+- doi: 10.1038/s41467-025-57422-4
+  type: primary
+  citation: 'FIORA: Local neighborhood-based prediction of compound mass spectra from
+    single fragmentation events'

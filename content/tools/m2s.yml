@@ -1,0 +1,62 @@
+$schema: ../../schemas/tool.schema.json
+slug: m2s
+name: M2S
+summary: A MATLAB toolbox for matching untargeted features between two LC-MS datasets.
+description: Use multifeature matching to find corresponding signals across datasets.
+links:
+  primary: https://github.com/rjdossan/M2S
+  documentation: https://github.com/rjdossan/M2S#readme
+resource_types:
+- software_application
+functions:
+  primary: preprocessing
+  capabilities:
+  - retention_time_alignment
+platforms:
+- lc_ms
+analysis_types:
+- untargeted
+interfaces:
+- matlab
+access:
+  model: source_available
+  notes: Consult the linked project for access, dependencies and applicable data or
+    software terms.
+data:
+  input_types:
+  - feature_table
+  output_types:
+  - feature_table
+  other_input_formats:
+  - Two processed LC-MS feature tables with mass and retention times
+  other_output_formats:
+  - Candidate matched feature pairs
+common_uses:
+- Use multifeature matching to find corresponding signals across datasets.
+scope:
+  designed_for:
+  - Use multifeature matching to find corresponding signals across datasets.
+  not_designed_for:
+  - Candidate pairs can be ambiguous when isomers co-elute or chromatographic drift
+    is large.
+  requirements:
+  - Provide mass and retention values and data with sufficient common features.
+  considerations:
+  - Candidate pairs can be ambiguous when isomers co-elute or chromatographic drift
+    is large.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Editorial review of the linked project and its cited evidence on 2026-12-03.
+    Software execution and live service operation were outside this review.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'
+publications:
+- doi: 10.1021/acs.analchem.1c03592
+  type: primary
+  citation: Match 2 Sets for matching untargeted LC-MS metabolomics features between
+    datasets

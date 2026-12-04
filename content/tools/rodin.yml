@@ -1,0 +1,77 @@
+$schema: ../../schemas/tool.schema.json
+slug: rodin
+name: Rodin
+summary: A Python toolkit and web interface for analyzing processed metabolomics data
+  and visualizing downstream results.
+description: The browser and Python interfaces work from processed feature measurements
+  and corresponding metadata. The documentation describes required table layouts and
+  downstream visualization.
+links:
+  primary: https://rodin-meta.com/
+  documentation: https://rodin-meta.com/guide/
+  repository: https://github.com/BM-Boris/rodin
+resource_types:
+- programming_package
+functions:
+  primary: statistics
+  capabilities:
+  - multivariate_statistics
+platforms:
+- platform_independent
+analysis_types:
+- untargeted
+interfaces:
+- python_package
+- web_app
+access:
+  model: open_source
+  license: MIT
+  notes: The Python package can be run locally. Review the hosted service's terms
+    before uploading study data.
+data:
+  input_types:
+  - feature_table
+  output_types:
+  - statistical_results
+  other_input_formats:
+  - Processed abundance table and sample metadata in the documented layouts
+  other_output_formats:
+  - Analysis tables and visualizations from the web or Python workflow
+publications:
+- doi: 10.1093/bioadv/vbaf088
+  type: primary
+  citation: 'Rodin: a streamlined metabolomics data analysis and visualization tool'
+common_uses:
+- Explore feature distributions and group patterns with consistent sample metadata.
+scope:
+  designed_for:
+  - A Python toolkit and web interface for analyzing processed metabolomics data and
+    visualizing downstream results.
+  not_designed_for:
+  - Extracting peaks from instrument files or inferring experimental design from the
+    data alone.
+  requirements:
+  - A processed feature matrix and corresponding sample information formatted for
+    the selected analysis.
+  considerations:
+  - Review transformations, group definitions and missing-value handling; check hosted
+    data terms before uploading.
+credits:
+- name: Boris Minasenko
+  role: developer
+  orcid: 0009-0007-2503-752X
+provenance:
+  submitted_by: developer
+  source_issue: https://github.com/scottjarmusch/metabolomics-navigator/issues/88
+  submitter_name: Boris Minasenko
+  public_attribution_consent: true
+  submitter_orcid: 0009-0007-2503-752X
+  developer_verified: false
+  notes: Reviewed the linked project documentation and primary publication on 2026-12-03.
+    This review did not include software execution or verification of service availability.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'

@@ -1,0 +1,63 @@
+$schema: ../../schemas/tool.schema.json
+slug: simms
+name: SimMS
+summary: A Python implementation of GPU-accelerated cosine scoring for large tandem
+  spectral comparisons.
+description: Compute spectral similarities for library search or comparison of spectral
+  collections.
+links:
+  primary: https://github.com/PangeAI/simms
+  documentation: https://github.com/PangeAI/simms#readme
+resource_types:
+- programming_package
+functions:
+  primary: spectral_analysis
+  capabilities:
+  - library_matching
+platforms:
+- multi_platform
+analysis_types:
+- untargeted
+interfaces:
+- python_package
+access:
+  model: open_source
+  notes: Consult the linked project for access, dependencies and applicable data or
+    software terms.
+  license: MIT
+data:
+  input_types:
+  - spectra
+  output_types:
+  - statistical_results
+  other_input_formats:
+  - Tandem spectra in the documented programmatic layout
+  other_output_formats:
+  - Pairwise cosine or modified cosine scores
+common_uses:
+- Compute spectral similarities for library search or comparison of spectral collections.
+scope:
+  designed_for:
+  - Compute spectral similarities for library search or comparison of spectral collections.
+  not_designed_for:
+  - Cosine agreement reflects spectral similarity and is not direct structural confirmation.
+  requirements:
+  - Use a supported GPU runtime and spectra prepared consistently with the chosen
+    scoring settings.
+  considerations:
+  - Cosine agreement reflects spectral similarity and is not direct structural confirmation.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Editorial review of the linked project and its cited evidence on 2026-12-03.
+    Software execution and live service operation were outside this review.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'
+publications:
+- doi: 10.1093/bioinformatics/btaf081
+  type: primary
+  citation: 'SimMS: GPU-accelerated cosine similarity for tandem mass spectrometry'

@@ -1,0 +1,61 @@
+$schema: ../../schemas/tool.schema.json
+slug: mimedb
+name: MiMeDB
+summary: A multi-omics resource linking metabolites with microorganisms and host contexts
+  in the human microbiome.
+description: Find known microbial metabolite associations and direct links to supporting
+  records.
+links:
+  primary: https://mimedb.org/
+  documentation: https://mimedb.org/
+resource_types:
+- database_knowledgebase
+functions:
+  primary: reference_data_search
+  capabilities:
+  - metadata_contextualization
+platforms:
+- platform_independent
+analysis_types:
+- metabolite_profiling
+interfaces:
+- web_app
+access:
+  model: unknown
+  notes: Consult the linked project for access, dependencies and applicable data or
+    software terms.
+data:
+  input_types:
+  - compound_list
+  output_types:
+  - pathway_data
+  other_input_formats:
+  - Metabolite, organism or microbial context queries
+  other_output_formats:
+  - Curated compound records and microbial associations
+common_uses:
+- Find known microbial metabolite associations and direct links to supporting records.
+scope:
+  designed_for:
+  - Find known microbial metabolite associations and direct links to supporting records.
+  not_designed_for:
+  - Database links may be indirect and do not establish a producer in a new sample.
+  requirements:
+  - Search a named compound or organism and inspect the curated context.
+  considerations:
+  - Database links may be indirect and do not establish a producer in a new sample.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Editorial review of the linked project and its cited evidence on 2026-12-03.
+    Software execution and live service operation were outside this review.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'
+publications:
+- doi: 10.1093/nar/gkac868
+  type: primary
+  citation: 'MiMeDB: the Human Microbial Metabolome Database'

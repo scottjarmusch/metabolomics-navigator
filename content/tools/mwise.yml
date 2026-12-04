@@ -1,0 +1,65 @@
+$schema: ../../schemas/tool.schema.json
+slug: mwise
+name: mWISE
+summary: An R algorithm for prioritizing candidate LC-MS annotations with mass and
+  biochemical context.
+description: Use contextual evidence to rank possible identities after generating
+  mass-based matches.
+links:
+  primary: https://github.com/b2slab/mWISE
+  documentation: https://github.com/b2slab/mWISE#readme
+resource_types:
+- programming_package
+functions:
+  primary: annotation_identification
+  capabilities:
+  - structure_database_search
+platforms:
+- lc_ms
+analysis_types:
+- untargeted
+interfaces:
+- r_package
+access:
+  model: source_available
+  notes: Consult the linked project for access, dependencies and applicable data or
+    software terms.
+data:
+  input_types:
+  - feature_table
+  output_types:
+  - compound_list
+  other_input_formats:
+  - Processed LC-MS feature masses and contextual information
+  other_output_formats:
+  - Ranked context-based metabolite predictions
+common_uses:
+- Use contextual evidence to rank possible identities after generating mass-based
+  matches.
+scope:
+  designed_for:
+  - Use contextual evidence to rank possible identities after generating mass-based
+    matches.
+  not_designed_for:
+  - Context can prioritize plausible candidates without distinguishing all isomers
+    or confirming identity.
+  requirements:
+  - Provide processed features and the reference records expected by the workflow.
+  considerations:
+  - Context can prioritize plausible candidates without distinguishing all isomers
+    or confirming identity.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Editorial review of the linked project and its cited evidence on 2026-12-03.
+    Software execution and live service operation were outside this review.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'
+publications:
+- doi: 10.1021/acs.analchem.1c00238
+  type: primary
+  citation: 'mWISE: metabolomics wise inference of speck entities'

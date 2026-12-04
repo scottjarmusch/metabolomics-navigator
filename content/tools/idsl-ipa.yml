@@ -1,0 +1,61 @@
+$schema: ../../schemas/tool.schema.json
+slug: idsl-ipa
+name: IDSL.IPA
+summary: An R package for extracting and evaluating chromatographic peaks in high-resolution
+  MS datasets.
+description: Generate LC-HRMS features for subsequent filtering, grouping and interpretation.
+links:
+  primary: https://cran.r-project.org/package=IDSL.IPA
+  documentation: https://cran.r-project.org/package=IDSL.IPA
+resource_types:
+- programming_package
+functions:
+  primary: preprocessing
+  capabilities:
+  - spectral_deconvolution
+platforms:
+- lc_ms
+analysis_types:
+- untargeted
+interfaces:
+- r_package
+access:
+  model: unknown
+  notes: Consult the linked project for access, dependencies and applicable data or
+    software terms.
+data:
+  input_types:
+  - raw_instrument_data
+  output_types:
+  - feature_table
+  other_input_formats:
+  - LC-HRMS data prepared for the R workflow
+  other_output_formats:
+  - Detected peaks and deconvoluted feature results
+common_uses:
+- Generate LC-HRMS features for subsequent filtering, grouping and interpretation.
+scope:
+  designed_for:
+  - Generate LC-HRMS features for subsequent filtering, grouping and interpretation.
+  not_designed_for:
+  - Inspect low-abundance and co-eluting features before downstream use.
+  requirements:
+  - Provide compatible LC-HRMS scans and set tolerances appropriate to the acquisition.
+  considerations:
+  - Inspect low-abundance and co-eluting features before downstream use.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Editorial review of the linked project and its cited evidence on 2026-12-03.
+    Software execution and live service operation were outside this review.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'
+publications:
+- doi: 10.1021/acs.jproteome.2c00120
+  type: primary
+  citation: Intrinsic Peak Analysis for spectral deconvolution in untargeted LC/HRMS
+    data

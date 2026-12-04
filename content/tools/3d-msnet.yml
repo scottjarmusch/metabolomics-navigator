@@ -1,0 +1,61 @@
+$schema: ../../schemas/tool.schema.json
+slug: 3d-msnet
+name: 3D-MSNet
+summary: A machine-learning workflow that extracts LC-MS features from multidimensional
+  signal data.
+description: Generate candidate features from high-resolution acquisitions for downstream
+  processing.
+links:
+  primary: https://github.com/CSi-Studio/3D-MSNet
+  documentation: https://github.com/CSi-Studio/3D-MSNet#readme
+resource_types:
+- programming_package
+functions:
+  primary: preprocessing
+  capabilities:
+  - peak_detection
+platforms:
+- lc_ms
+analysis_types:
+- untargeted
+interfaces:
+- python_package
+access:
+  model: source_available
+  notes: Consult the linked project for access, dependencies and applicable data or
+    software terms.
+data:
+  input_types:
+  - raw_instrument_data
+  output_types:
+  - feature_table
+  other_input_formats:
+  - Compatible high-resolution LC-MS acquisitions
+  other_output_formats:
+  - Detected chromatographic mass spectrometry features
+common_uses:
+- Generate candidate features from high-resolution acquisitions for downstream processing.
+scope:
+  designed_for:
+  - Generate candidate features from high-resolution acquisitions for downstream processing.
+  not_designed_for:
+  - Review integration and missed or spurious features when transferring across instruments.
+  requirements:
+  - Use supported exports and acquisition conditions suitable for the model.
+  considerations:
+  - Review integration and missed or spurious features when transferring across instruments.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Editorial review of the linked project and its cited evidence on 2026-12-03.
+    Software execution and live service operation were outside this review.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'
+publications:
+- doi: 10.1093/bioinformatics/btad195
+  type: primary
+  citation: '3D-MSNet: deep learning for LC-MS feature extraction'

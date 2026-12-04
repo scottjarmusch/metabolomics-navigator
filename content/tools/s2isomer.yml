@@ -1,0 +1,63 @@
+$schema: ../../schemas/tool.schema.json
+slug: s2isomer
+name: S2IsoMEr
+summary: An R package for metabolite enrichment analyses that account for multiple
+  candidate identities per spatial or single-cell feature.
+description: Interpret compound sets without forcing each ion to a single candidate
+  identity.
+links:
+  primary: https://github.com/alexandrovteam/S2IsoMEr
+  documentation: https://bisho2122.github.io/S2IsoMEr/index.html
+resource_types:
+- programming_package
+functions:
+  primary: pathway_interpretation
+  capabilities:
+  - pathway_enrichment
+platforms:
+- imaging_ms
+analysis_types:
+- spatial_metabolomics
+interfaces:
+- r_package
+access:
+  model: source_available
+  notes: Consult the linked project for access, dependencies and applicable data or
+    software terms.
+data:
+  input_types:
+  - compound_list
+  output_types:
+  - statistical_results
+  other_input_formats:
+  - Spatial feature to candidate compound mappings and background
+  other_output_formats:
+  - Enrichment results accounting for ambiguous assignments
+common_uses:
+- Interpret compound sets without forcing each ion to a single candidate identity.
+scope:
+  designed_for:
+  - Interpret compound sets without forcing each ion to a single candidate identity.
+  not_designed_for:
+  - Enrichment supports set-level hypotheses and does not resolve individual isomers.
+  requirements:
+  - Provide candidate mappings and a background representing the experiment's searchable
+    features.
+  considerations:
+  - Enrichment supports set-level hypotheses and does not resolve individual isomers.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Editorial review of the linked project and its cited evidence on 2026-12-03.
+    Software execution and live service operation were outside this review.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'
+publications:
+- doi: 10.1093/bioadv/vbaf100
+  type: primary
+  citation: Enrichment analysis for spatial and single-cell metabolomics accounting
+    for molecular ambiguity

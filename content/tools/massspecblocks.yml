@@ -1,0 +1,72 @@
+$schema: ../../schemas/tool.schema.json
+slug: massspecblocks
+name: MassSpecBlocks
+summary: A database editor for assembling custom nonribosomal peptide and polyketide
+  sequences for tandem-MS interpretation in CycloBranch.
+description: The editor links curated monomer structures to sequence definitions and
+  can look up chemical structures in external reference databases.
+links:
+  primary: https://github.com/privrja/MassSpecBlocks
+  documentation: https://github.com/privrja/MassSpecBlocks#readme
+  repository: https://github.com/privrja/MassSpecBlocks
+resource_types:
+- web_service
+functions:
+  primary: data_management_sharing
+  capabilities:
+  - structure_database_search
+platforms:
+- lc_ms
+analysis_types:
+- untargeted
+interfaces:
+- web_app
+access:
+  model: open_source
+  license: MIT
+  notes: The listed license applies to the project code. Check terms for included
+    or external data and libraries.
+data:
+  input_types:
+  - molecular_structures
+  output_types:
+  - compound_list
+  other_input_formats:
+  - Curated building-block structures and sequence definitions in the application
+  other_output_formats:
+  - Building-block and sequence database exports for CycloBranch
+publications:
+- doi: 10.1186/s13321-021-00530-2
+  type: primary
+  citation: 'MassSpecBlocks: a web-based tool to create building blocks and sequences
+    of nonribosomal peptides and polyketides for tandem mass spectra analysis'
+common_uses:
+- Curate reusable structural building blocks and export candidate sequences for downstream
+  spectrum analysis.
+scope:
+  designed_for:
+  - A database editor for assembling custom nonribosomal peptide and polyketide sequences
+    for tandem-MS interpretation in CycloBranch.
+  not_designed_for:
+  - Matching sample spectra within the database editor or assigning compounds from
+    an export alone.
+  requirements:
+  - Known or proposed structures and building-block definitions plus a compatible
+    downstream workflow.
+  considerations:
+  - Proposed sequences and modifications constrain the search; inspect imported structure
+    records before using them.
+related_tools:
+- slug: cyclobranch
+  relationship: integration
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Reviewed the linked project documentation and primary publication on 2026-12-03.
+    This review did not include software execution or verification of service availability.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'

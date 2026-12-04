@@ -1,0 +1,69 @@
+$schema: ../../schemas/tool.schema.json
+slug: glykan-az
+name: GlyKAn AZ
+summary: A MATLAB app for assigning fluorescently labelled N-linked glycan peaks using
+  precursor and fragment mass searches.
+description: The graphical workflow searches accurate precursor and fragment masses
+  against glycan references and generates annotated spectra and tables for review.
+links:
+  primary: https://github.com/ZaylaSchaeffer/GlyKAn-AZ-application
+  documentation: https://github.com/ZaylaSchaeffer/GlyKAn-AZ-application#readme
+  repository: https://github.com/ZaylaSchaeffer/GlyKAn-AZ-application
+resource_types:
+- software_application
+functions:
+  primary: annotation_identification
+  capabilities:
+  - library_matching
+platforms:
+- lc_ms
+analysis_types:
+- targeted
+interfaces:
+- matlab
+access:
+  model: open_source
+  license: MIT
+  notes: The listed license applies to the project code. Check terms for included
+    or external data and libraries.
+data:
+  input_types:
+  - spectra
+  output_types:
+  - report
+  other_input_formats:
+  - LC-MS/MS glycan peak data in the application layout
+  other_output_formats:
+  - Tables and annotated glycan spectrum figures
+publications:
+- doi: 10.1186/s12859-023-05346-5
+  type: primary
+  citation: A MATLAB-based app to improve LC-MS/MS data analysis for N-linked glycan
+    peak identification
+common_uses:
+- Check candidate N-glycans against the app's reference data and review annotated
+  MS/MS peaks.
+scope:
+  designed_for:
+  - A MATLAB app for assigning fluorescently labelled N-linked glycan peaks using
+    precursor and fragment mass searches.
+  not_designed_for:
+  - Untargeted small-molecule annotation or resolving every linkage isomer from mass
+    alone.
+  requirements:
+  - A supported MATLAB setup, compatible glycan inputs and the appropriate label and
+    search settings.
+  considerations:
+  - Verify library and labelled-glycan assumptions before transferring the workflow
+    to another method.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Reviewed the linked project documentation and primary publication on 2026-12-03.
+    This review did not include software execution or verification of service availability.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'

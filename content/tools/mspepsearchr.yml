@@ -1,0 +1,61 @@
+$schema: ../../schemas/tool.schema.json
+slug: mspepsearchr
+name: mspepsearchr
+summary: An R interface to the NIST MSPepSearch search executable.
+description: Incorporate NIST-style spectrum searching into a scriptable R workflow.
+links:
+  primary: https://github.com/AndreySamokhin/mssearchr
+  documentation: https://github.com/AndreySamokhin/mssearchr#readme
+resource_types:
+- programming_package
+functions:
+  primary: spectral_analysis
+  capabilities:
+  - library_matching
+platforms:
+- lc_ms
+analysis_types:
+- untargeted
+interfaces:
+- r_package
+access:
+  model: source_available
+  notes: Consult the linked project for access, dependencies and applicable data or
+    software terms.
+data:
+  input_types:
+  - spectra
+  output_types:
+  - compound_list
+  other_input_formats:
+  - Tandem spectra and a compatible NIST-format search library
+  other_output_formats:
+  - Candidate spectral hits and scores
+common_uses:
+- Incorporate NIST-style spectrum searching into a scriptable R workflow.
+scope:
+  designed_for:
+  - Incorporate NIST-style spectrum searching into a scriptable R workflow.
+  not_designed_for:
+  - Search-algorithm settings and library contents determine the hits returned.
+  requirements:
+  - Install the documented executable and obtain a compatible library with suitable
+    terms.
+  considerations:
+  - Search-algorithm settings and library contents determine the hits returned.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Editorial review of the linked project and its cited evidence on 2026-12-03.
+    Software execution and live service operation were outside this review.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'
+publications:
+- doi: 10.1021/jasms.5c00322
+  type: primary
+  citation: High-Throughput Mass Spectral Library Searching of Small Molecules in
+    R with NIST MSPepSearch

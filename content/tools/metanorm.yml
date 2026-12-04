@@ -1,0 +1,66 @@
+$schema: ../../schemas/tool.schema.json
+slug: metanorm
+name: Metanorm
+summary: A metabolomics normalization workflow for accounting for measurement scale
+  and experimental design.
+description: Process an abundance matrix and inspect the effect of normalization on
+  downstream comparisons.
+links:
+  primary: https://github.com/UGent-LIMET/Metanorm
+  documentation: https://github.com/UGent-LIMET/Metanorm#readme
+resource_types:
+- programming_package
+functions:
+  primary: normalization
+  capabilities:
+  - multivariate_statistics
+platforms:
+- platform_independent
+analysis_types:
+- untargeted
+interfaces:
+- r_package
+access:
+  model: source_available
+  notes: Consult the linked project for access, dependencies and applicable data or
+    software terms.
+data:
+  input_types:
+  - feature_table
+  output_types:
+  - feature_table
+  other_input_formats:
+  - Feature abundance matrices with relevant experimental information
+  other_output_formats:
+  - Normalized feature measurements
+common_uses:
+- Process an abundance matrix and inspect the effect of normalization on downstream
+  comparisons.
+scope:
+  designed_for:
+  - Process an abundance matrix and inspect the effect of normalization on downstream
+    comparisons.
+  not_designed_for:
+  - Check preserved biological variation separately from variation the normalization
+    aims to remove.
+  requirements:
+  - Match the design and input data to the method described in the project documentation.
+  considerations:
+  - Check preserved biological variation separately from variation the normalization
+    aims to remove.
+provenance:
+  submitted_by: curator
+  developer_verified: false
+  notes: Editorial review of the linked project and its cited evidence on 2026-12-03.
+    Software execution and live service operation were outside this review.
+status:
+  entry: published
+  review: editorially_reviewed
+  created_at: '2026-12-03'
+  updated_at: '2026-12-03'
+  last_editorial_review: '2026-12-03'
+publications:
+- doi: 10.1021/acs.analchem.5c06841
+  type: primary
+  citation: Robust metabolomics data normalization across scales and experimental
+    designs
