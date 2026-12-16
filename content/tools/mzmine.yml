@@ -11,8 +11,8 @@ description: MZmine is a modular mass-spectrometry processing environment with g
   models; statistics and fragmentation dashboards; and direct exports/integrations with GNPS, SIRIUS, MetaboAnalyst,
   and other downstream resources.
 links:
-  primary: https://mzmine.github.io/
-  homepage: https://mzmine.github.io/
+  primary: https://mzio.io/mzmine/
+  homepage: https://mzio.io/mzmine/
   repository: https://github.com/mzmine/mzmine
   documentation: https://mzmine.github.io/mzmine_documentation/
   issue_tracker: https://github.com/mzmine/mzmine/issues
@@ -128,8 +128,8 @@ related_tools:
 maintenance:
   status: active
   last_checked: '2026-08-24'
-  latest_version: 4.10.6
-  latest_release_date: '2026-06-03'
+  latest_version: 4.11.15
+  latest_release_date: '2026-11-17'
 credits: []
 provenance:
   submitted_by: curator
@@ -141,7 +141,7 @@ status:
   entry: published
   review: editorially_reviewed
   created_at: '2026-08-04'
-  updated_at: '2026-09-08'
+  updated_at: '2026-12-16'
   last_verified: '2026-08-24'
   last_editorial_review: '2026-09-06'
 scope:
